@@ -16,6 +16,7 @@ Updates the modpack from Minecraft 1.20.1 to 1.21.1. Note that Minecraft does no
 - Quark - mostly added as a prerequisite for Integrated Structures, but the Rope Arrow is pretty cool
 - Supplementaries - mostly added as a prerequisite for Integrated Structures, but it also replaces Wearable Quivers
 - XP Tome - adds a book that can store XP
+- MmmMmmMmmMmm - adds a target dummy item that you can equip armor on and test your weapon DPS against
 
 #### Worldgen
 - Dynamic Trees - trees, cacti, and giant mushrooms grow by stages in game
