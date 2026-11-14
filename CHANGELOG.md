@@ -37,6 +37,7 @@ Updates the modpack from Minecraft 1.20.1 to 1.21.1. Note that Minecraft does no
 - Lithium - optimizes game logic such as mob AI and physics
 - ModernFix - faster loading and lower memory usage
 - Yeetus Experimentus - hides the experimental settings warning when creating or loading a world, which also prevents a performance issue
+- Particle Core - particle optimizations, also turns off potion effect bubbles on the player
 
 #### Visuals
 - Distant Horizons - renders terrain outside of normal view distance
@@ -49,6 +50,7 @@ Updates the modpack from Minecraft 1.20.1 to 1.21.1. Note that Minecraft does no
 #### Quality of Life
 - Friends For Life - replacement for Respawnable Pets and Horse Whistle Reloaded; adds collars that make pets respawn, and a book for teleporting them to you
 - QuarkPonders - adds Create-style Ponder tutorials for Quark blocks
+- InventoryHUD+ - used for displaying potion effect icons in the top right of the screen, replaces Stylish Effects
 
 #### Fun
 - Smarter Farmers (farmers replant) - villager farmers replant the crops they harvest

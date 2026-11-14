@@ -8,7 +8,7 @@
 		"disabledDefaultRenders": []
 	},
 	"screenOptions": {
-		"selectedScreenType": "ORIGINAL",
+		"selectedScreenType": "EXPERIMENTAL_V1",
 		"showUnusedSlots": false,
 		"allowSlotScrolling": true,
 		"inventoryButtonOffset": {
@@ -21,7 +21,7 @@
 		},
 		"isDarkMode": false,
 		"showEquippedStackSlotType": true,
-		"entityLooksAtMouseCursor": false,
+		"entityLooksAtMouseCursor": true,
 		"allowSideBarCraftingGrid": true,
 		"showGroupTabs": true,
 		"hoveredOptions": {
