@@ -1,0 +1,9 @@
+general = {disable_mod = false, hide_bossbar = false, shadow_text = true, auto_start = false, animationSpeed = 3.0, always_show_ping = false, hide_debug_crosshair = true, background_color = 1867534416, space_modules = false, always_show_profiler = false, animations = true, fontScale = 0.8, hide_sidebar = false, always_show_tps = false}
+modules_right = []
+[[modules_left]]
+	color_high = 5635925
+	color_med = 16777045
+	name = "fps"
+	lines = {fps = true}
+	enabled = true
+	color_low = 16733525
