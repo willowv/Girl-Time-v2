@@ -69,6 +69,9 @@ Updates the modpack from Minecraft 1.20.1 to 1.21.1. Note that Minecraft does no
 - Configure carry-on specifically for chests, barrels, cabinets, boats, and minecarts
 - Adjusted bounties, trades, and skills to account for mods that were replaced or lost coming to 1.21.1
 
+### Fixed
+- NetherPortalFix - nether portals remember which overworld portal you came from so you get sent back there when you return
+
 ### Removed
 Unless otherwise noted, mods were removed because they were not available on 1.21.1 Neoforge.
 
