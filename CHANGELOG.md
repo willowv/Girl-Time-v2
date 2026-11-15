@@ -55,6 +55,7 @@ Updates the modpack from Minecraft 1.20.1 to 1.21.1. Note that Minecraft does no
 
 #### Fun
 - Smarter Farmers (farmers replant) - villager farmers replant the crops they harvest
+- Simple Music Control - jukeboxes pause world music when you play a cassette, and adds now playing toasts
 
 ### Changed
 - Use vanilla textures for lootr, a lot of builders choose specific blocks for an aesthetic reason

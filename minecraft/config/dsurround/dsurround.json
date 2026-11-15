@@ -121,10 +121,10 @@
     "enableParticles": true,
     // Enable/disable waterfall mist: many small puffs of mist thrown up where a waterfall lands
     // Default: true
-    "enableMist": true,
+    "enableMist": false,
     // Enable/disable water froth: foam where flowing water drops one block (with a gentle sound) and around where waterfalls land
     // Default: true
-    "enableFroth": true
+    "enableFroth": false
   },
   // Configuration options for flame jets
   "flameJetOptions": {
@@ -350,7 +350,7 @@
     // Replace Minecraft's music manager with modded version
     // Default: true
     // Changes take effect after restarting Minecraft
-    "replaceMusicManager": true,
+    "replaceMusicManager": false,
     // Reduce the wait time between music plays by a percentage
     // Range: 0 - 100, default: 0
     "reduceWaitTime": 0
