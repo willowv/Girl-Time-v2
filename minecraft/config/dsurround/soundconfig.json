@@ -4,6 +4,14 @@
     "soundEventId": "minecraft:block.water.ambient"
   },
   {
+    "soundEventId": "minecraft:block.wooden_door.close",
+    "volumeScale": 21
+  },
+  {
+    "soundEventId": "minecraft:block.wooden_door.open",
+    "volumeScale": 25
+  },
+  {
     "action": "cull",
     "soundEventId": "minecraft:entity.chicken.ambient"
   },
@@ -30,6 +38,64 @@
   },
   {
     "action": "cull",
+    "soundEventId": "minecraft:entity.villager.ambient"
+  },
+  {
+    "action": "block",
+    "soundEventId": "minecraft:entity.villager.work_armorer",
+    "volumeScale": 104
+  },
+  {
+    "action": "block",
+    "soundEventId": "minecraft:entity.villager.work_butcher"
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_cartographer",
+    "volumeScale": 51
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_cleric",
+    "volumeScale": 21
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_farmer",
+    "volumeScale": 36
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_fisherman",
+    "volumeScale": 23
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_fletcher",
+    "volumeScale": 33
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_leatherworker",
+    "volumeScale": 41
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_librarian",
+    "volumeScale": 79
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_mason",
+    "volumeScale": 32
+  },
+  {
+    "action": "block",
+    "soundEventId": "minecraft:entity.villager.work_shepherd",
+    "volumeScale": 34
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_toolsmith",
+    "volumeScale": 35
+  },
+  {
+    "soundEventId": "minecraft:entity.villager.work_weaponsmith",
+    "volumeScale": 34
+  },
+  {
+    "action": "cull",
     "soundEventId": "minecraft:entity.wither.death",
     "volumeScale": 10
   },
@@ -37,9 +103,5 @@
     "action": "cull",
     "soundEventId": "minecraft:entity.wither.spawn",
     "volumeScale": 10
-  },
-  {
-    "action": "cull",
-    "soundEventId": "minecrat:entity.villager.ambient"
   }
 ]
