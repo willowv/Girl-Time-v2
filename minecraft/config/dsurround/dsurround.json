@@ -359,7 +359,7 @@
   "diagnostics": {
     // Enables/disables debug logging of the mod
     // Default: false
-    "enableDebugLogging": true,
+    "enableDebugLogging": false,
     // Bitmask for toggling various debug traces
     // Default: 0
     "traceMask": 0,
