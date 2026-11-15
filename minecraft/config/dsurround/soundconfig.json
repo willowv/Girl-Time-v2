@@ -26,11 +26,23 @@
   },
   {
     "action": "cull",
+    "soundEventId": "minecraft:entity.evoker.ambient"
+  },
+  {
+    "action": "cull",
+    "soundEventId": "minecraft:entity.illusioner.ambient"
+  },
+  {
+    "action": "cull",
     "soundEventId": "minecraft:entity.llama.ambient"
   },
   {
     "action": "cull",
     "soundEventId": "minecraft:entity.pig.ambient"
+  },
+  {
+    "action": "cull",
+    "soundEventId": "minecraft:entity.pillager.ambient"
   },
   {
     "action": "cull",
@@ -93,6 +105,10 @@
   {
     "soundEventId": "minecraft:entity.villager.work_weaponsmith",
     "volumeScale": 34
+  },
+  {
+    "action": "cull",
+    "soundEventId": "minecraft:entity.vindicator.ambient"
   },
   {
     "action": "cull",

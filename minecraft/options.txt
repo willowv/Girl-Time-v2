@@ -1,7 +1,7 @@
 version:3955
 ao:true
 biomeBlendRadius:2
-enableVsync:true
+enableVsync:false
 entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
@@ -16,7 +16,7 @@ fullscreen:true
 gamma:0.5
 graphicsMode:1
 guiScale:0
-maxFps:60
+maxFps:260
 mipmapLevels:4
 narrator:0
 particles:0
@@ -194,7 +194,6 @@ key_key.simple_music_control.next_music_track:key.keyboard.m
 key_key.simple_music_control.toggle_music:key.keyboard.unknown
 key_key.antique_atlas.open:key.keyboard.m
 key_key.dead_reckoning.toggle:key.keyboard.f1
-key_key.wolfrules.battle_summon:key.keyboard.unknown
 key_key.jade.config:key.keyboard.keypad.0
 key_key.jade.show_overlay:key.keyboard.keypad.1
 key_key.jade.toggle_liquid:key.keyboard.keypad.2

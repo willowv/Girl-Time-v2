@@ -121,10 +121,10 @@
     "enableParticles": true,
     // Enable/disable waterfall mist: many small puffs of mist thrown up where a waterfall lands
     // Default: true
-    "enableMist": false,
+    "enableMist": true,
     // Enable/disable water froth: foam where flowing water drops one block (with a gentle sound) and around where waterfalls land
     // Default: true
-    "enableFroth": false
+    "enableFroth": true
   },
   // Configuration options for flame jets
   "flameJetOptions": {
@@ -133,7 +133,7 @@
     "enableFlameJets": true,
     // Enable/disable the flicker of flame jets' and burning mobs' light on their surroundings
     // Default: true
-    "enableLight": false
+    "enableLight": true
   },
   // Configuration options for fireflies
   "fireflyOptions": {
@@ -145,7 +145,7 @@
     "enableGlow": true,
     // Enable/disable fireflies lighting the grass, leaves and ground close to them. Not shown while a shader pack is in use
     // Default: true
-    "enableLight": false
+    "enableLight": true
   },
   // Configuration options for entity effects
   "entityEffects": {
@@ -157,7 +157,7 @@
     "enableBowPull": true,
     // Enable/disable breath effect in cold biomes and underwater
     // Default: true
-    "enableBreathEffect": false,
+    "enableBreathEffect": true,
     // Enable/disable breath from animals (cows, sheep, horses, wolves...) near you, along with the breath effect
     // Default: true
     "enableAnimalBreath": true,
@@ -313,7 +313,7 @@
     "groundFogQuality": "FAST",
     // Clouds that change with the weather: scattered puffs that build up through fair afternoons, a low dark deck in a storm, towering in a thunderstorm. Drawn in place of vanilla's clouds
     // Default: true
-    "enableDynamicClouds": false,
+    "enableDynamicClouds": true,
     // How far dynamic clouds reach, in chunks, whatever the render distance
     // Range: 8 - 32, default: 24
     "cloudDistance": 24
