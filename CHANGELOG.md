@@ -82,7 +82,6 @@ Unless otherwise noted, mods were removed because they were not available on 1.2
 - Restful Slumber
 - Village Business - added More Nuggets to keep emerald nuggets for trading purposes
 - Wearable Quivers - replaced by the quiver added in Supplementaries
-- Wolf Rules
 
 #### Structures
 - Awesome Dungeon Nether

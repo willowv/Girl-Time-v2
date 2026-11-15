@@ -103,5 +103,33 @@
     "action": "cull",
     "soundEventId": "minecraft:entity.wither.spawn",
     "volumeScale": 10
+  },
+  {
+    "action": "block",
+    "soundEventId": "minecraft:entity.wolf.ambient"
+  },
+  {
+    "soundEventId": "minecraft:entity.wolf.death",
+    "volumeScale": 30
+  },
+  {
+    "soundEventId": "minecraft:entity.wolf.growl",
+    "volumeScale": 50
+  },
+  {
+    "soundEventId": "minecraft:entity.wolf.howl",
+    "volumeScale": 51
+  },
+  {
+    "soundEventId": "minecraft:entity.wolf.hurt",
+    "volumeScale": 49
+  },
+  {
+    "soundEventId": "minecraft:entity.wolf.shake",
+    "volumeScale": 42
+  },
+  {
+    "soundEventId": "minecraft:entity.wolf.whine",
+    "volumeScale": 35
   }
 ]
