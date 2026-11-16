@@ -1,7 +1,7 @@
 {
 	"health": {
-		"title": "Swim Speed",
-		"description": "Move faster underwater.",
+		"title": "Swimming",
+		"description": "Move faster underwater and hold your breath for longer.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -13,6 +13,22 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "additionalentityattributes:generic.water_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
 					"value": 0.02,
 					"operation": "multiply_base"
 				}
@@ -32,7 +48,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:natural_regeneration",
+					"attribute": "irons_rpg_tweaks:natural_regen_speed",
 					"value": 0.02,
 					"operation": "multiply_base"
 				}
@@ -41,7 +57,7 @@
 	},
 	"speed": {
 		"title": "Speed",
-		"description": "Move faster.",
+		"description": "Move faster while sprinting.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -52,7 +68,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "generic.movement_speed",
+					"attribute": "puffish_attributes:sprinting_speed",
 					"value": 0.02,
 					"operation": "multiply_base"
 				}
@@ -173,7 +189,7 @@
 		]
 	},
 	"bundle": {
-		"title": "Gift of Luggage",
+		"title": "Gift of the Collector",
 		"description": "Get a special dyeable bag for holding bits and bobs.",
 		"icon": {
 			"type": "item",
@@ -191,7 +207,7 @@
 		]
 	},
 	"atlas": {
-		"title": "Gift of Navigation",
+		"title": "Gift of the Navigator",
 		"description": "Get a magic atlas that tracks where you've been.",
 		"icon": {
 			"type": "item",

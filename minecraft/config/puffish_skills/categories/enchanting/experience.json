@@ -96,11 +96,11 @@
 				"experience": [
 					{
 						"condition": "is_magic",
-						"expression": "amount * 2"
+						"expression": "amount * 6"
 					},
 					{
 						"condition": "is_harming_arrow | is_strong_harming_arrow | is_healing_arrow | is_strong_healing_arrow",
-						"expression": "amount * 2"
+						"expression": "amount * 6"
 					}
 				]
 			}

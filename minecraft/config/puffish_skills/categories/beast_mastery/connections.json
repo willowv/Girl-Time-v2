@@ -49,6 +49,40 @@
 				"2hisuqoqc9niw9s4",
 				"p2mbgsql0a3aech8"
 			]
+		],
+		"bidirectional": [
+			[
+				"glnjay80a3116jt9",
+				"wjed0toqaz59jv4h"
+			],
+			[
+				"wjed0toqaz59jv4h",
+				"0vj99oxiszvj5r85"
+			],
+			[
+				"0vj99oxiszvj5r85",
+				"3qh38x4i3xlzfxna"
+			],
+			[
+				"3qh38x4i3xlzfxna",
+				"0xv6kmmvdfsbg7zd"
+			],
+			[
+				"ackbk06sdcd6niad",
+				"f2yo79hsxr6l1v1l"
+			],
+			[
+				"f2yo79hsxr6l1v1l",
+				"p7ncj8bwy81kcumg"
+			],
+			[
+				"p7ncj8bwy81kcumg",
+				"cvx6aqgc8bxpg36l"
+			],
+			[
+				"cvx6aqgc8bxpg36l",
+				"ackbk06sdcd6niad"
+			]
 		]
 	}
 }

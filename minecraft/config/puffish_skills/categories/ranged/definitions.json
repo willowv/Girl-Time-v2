@@ -100,19 +100,19 @@
 		]
 	},
 	"weapon_gift_arrows": {
-		"title": "Gift of Weaponry: Spectral Arrows",
-		"description": "Get a quiver of 64 spectral arrows.",
+		"title": "Gift of the Horizon Walker",
+		"description": "Get a quiver accessory full of special arrows you can quickly swap between.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:spectral_arrow"
+				"item": "supplementaries:quiver"
 			}
 		},
 		"rewards": [
 			{
 				"type": "puffish_skills:command",
 				"data": {
-					"command": "give @s minecraft:spectral_arrow 64"
+					"command": "/give @s supplementaries:quiver[supplementaries:quiver_content={selected_slot: 0, items: [{id: \"spectral_arrow\", count: 64}, {id: \"tipped_arrow\", count: 16, components: {\"potion_contents\": {potion: \"minecraft:harming\"}}}, {id: \"tipped_arrow\", count: 16, components: {\"potion_contents\": {potion: \"minecraft:healing\"}}}, {id: \"tipped_arrow\", count: 16, components: {\"potion_contents\": {potion: \"minecraft:weakness\"}}}, {id: \"tipped_arrow\", count: 16, components: {\"potion_contents\": {potion: \"minecraft:slowness\"}}}, {id: \"tipped_arrow\", count: 4, components: {\"potion_contents\": {potion: \"apothic_attributes:levitation\"}}}]}]"
 				}
 			}
 		]

@@ -25,14 +25,8 @@
 	},
 	"z0gwpb5np1ajehqz": {
 		"definition": "weapon_gift_arrows",
-		"x": 29.564145040361176,
-		"y": -12.245869835682875,
-		"root": true
-	},
-	"sll6xl2jpkfkpefe": {
-		"definition": "weapon_gift_arrows",
-		"x": -29.564145040361176,
-		"y": 12.245869835682871,
+		"x": 0,
+		"y": 0,
 		"root": true
 	},
 	"b1rk9ycm4ag7mwr1": {

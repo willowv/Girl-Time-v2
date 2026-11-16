@@ -25,7 +25,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:diamond_horse_armor"
+				"item": "minecraft:iron_horse_armor"
 			}
 		},
 		"rewards": [
@@ -59,83 +59,9 @@
 			}
 		]
 	},
-	"thirst": {
-		"title": "Thrill of the Hunt",
-		"description": "Restore some health based on damage you deal.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "ender_eye"
-			}
-		},
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:life_steal",
-					"value": 0.04,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
-	"splash_regen": {
-		"title": "Splash potions of Regeneration",
-		"description": "Get an 8-pack of regeneration splash potions.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:splash_potion"
-			}
-		},
-		"rewards": [
-			{
-				"type": "puffish_skills:command",
-				"data": {
-					"command": "/give @s minecraft:splash_potion{Potion:\"minecraft:long_regeneration\"} 8"
-				}
-			}
-		]
-	},
-	"splash_fire_resist": {
-		"title": "Splash potions of Fire Resistance",
-		"description": "Get an 8-pack of fire resistance splash potions.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:splash_potion"
-			}
-		},
-		"rewards": [
-			{
-				"type": "puffish_skills:command",
-				"data": {
-					"command": "/give @s minecraft:splash_potion{Potion:\"minecraft:long_fire_resistance\"} 8"
-				}
-			}
-		]
-	},
-	"splash_speed": {
-		"title": "Splash potions of Speed",
-		"description": "Get an 8-pack of speed splash potions.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:splash_potion"
-			}
-		},
-		"rewards": [
-			{
-				"type": "puffish_skills:command",
-				"data": {
-					"command": "/give @s minecraft:splash_potion{Potion:\"minecraft:long_swiftness\"} 8"
-				}
-			}
-		]
-	},
-	"whistle": {
+	"pokedex": {
 		"title": "Gift of the Professor",
-		"description": "Get a magic book that allows you to summon and dismiss your collared pets.",
+		"description": "Get a magic collar and a magic book that allows you to summon and dismiss collared pets.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -148,12 +74,18 @@
 				"data": {
 					"command": "/give @s friendsforlife:pet_roster"
 				}
+			},
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"command": "/give @s friendsforlife:collar"
+				}
 			}
 		]
 	},
-	"etheric_gem": {
-		"title": "Gift of the Sunbeam",
-		"description": "Get a magic collar that grants animal friends protection from harm.",
+	"pokeball": {
+		"title": "Additional Collar",
+		"description": "Get another magic collar that grants animal friends protection from harm.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -165,6 +97,78 @@
 				"type": "puffish_skills:command",
 				"data": {
 					"command": "/give @s friendsforlife:collar"
+				}
+			}
+		]
+	},
+	"horse_armor": {
+		"title": "Gift of the Cavalier",
+		"description": "Get diamond armor for your horse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"command": "/give @s friendsforlife:collar"
+				}
+			}
+		]
+	},
+	"wolf_armor": {
+		"title": "Gift of the Mercenary",
+		"description": "Get armor for your wolf.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wolf_armor"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"command": "/give @s minecraft:wolf_armor"
+				}
+			}
+		]
+	},
+	"dog_food": {
+		"title": "Gift of the Farmer's Dog",
+		"description": "Some tasty meals for your best friend.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "farmersdelight:dog_food"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"command": "/give @s farmersdelight:dog_food 5"
+				}
+			}
+		]
+	},
+	"horse_food": {
+		"title": "Gift of the Horse's Mouth",
+		"description": "Some tasty meals for your best friend.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "farmersdelight:horse_feed"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"command": "/give @s farmersdelight:horse_feed 5"
 				}
 			}
 		]

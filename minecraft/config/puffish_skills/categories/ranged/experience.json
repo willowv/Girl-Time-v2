@@ -32,7 +32,7 @@
 				"experience": [
 					{
 						"condition": "is_projectile",
-						"expression": "amount * 3"
+						"expression": "amount * 6"
 					}
 				]
 			}
