@@ -497,7 +497,7 @@
 		#Increase this number to alter the probability for a Skeleton with quiver to spawn. Note that this also depends on local difficulty so you wont ever see them on easy and very rarely on normal. Similar logic to equipment
 		# Default: 0.03
 		# Range: 0.0 ~ 1.0
-		quiver_skeleton_spawn_chance = 1.0
+		quiver_skeleton_spawn_chance = 0.0
 		#If enabled, the quiver skeleton spawn chance will depend on the local difficulty of the world. If disabled, it will always be the same
 		quiver_skeleton_spawn_depend_on_global_difficulty = false
 		#Allows quiver to only be used when in offhand or in curio invSlot
@@ -773,7 +773,7 @@
 
 	[tweaks.sus_recipes]
 		#Adds recipes to craft suspicious gravel and suspicious sand
-		enabled = true
+		enabled = false
 
 	[tweaks.slimed_effect]
 		enabled = true
@@ -793,7 +793,7 @@
 
 	[tweaks.clock_and_compass]
 		#Allow to right click with a clock to display current time in numerical form
-		clock_right_click = true
+		clock_right_click = false
 		#Allow to right click with a compass to display current coordinates in numerical form
 		compass_right_click = false
 		#Allow these features to work in dimensions like nether or end where normally clocks don't work
