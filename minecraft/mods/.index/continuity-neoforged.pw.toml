@@ -1,20 +1,20 @@
-filename = 'ContinuityNeoForge-3.0.9+1.21.1.jar'
+filename = 'ContinuityNeoForge-3.0.11+1.21.1.jar'
 name = 'Continuity: NeoForged'
-side = 'client'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.0.9+1.21.1'
+x-prismlauncher-version-number = '3.0.11+1.21.1'
 
 [download]
-hash = '62f0917e9a2bb45f3d72d4a0a3f9fc5da2c228c8b4966bf00f2493fdffd9c9a822a22d8ea4472942c0474af3e89579f8b415d9ac09022463d3250b46765d6221'
+hash = 'c066d53e2841ecb4b31be6992771399dd23f21c9f13a8a40a12f8a99da4d57b04a72c6a816f874026b736503efc89a242402a620336280028da7d232129333b5'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/AOAMhINn/versions/kgny9dWp/ContinuityNeoForge-3.0.9%2B1.21.1.jar'
+url = 'https://cdn.modrinth.com/data/AOAMhINn/versions/lpyteeFb/ContinuityNeoForge-3.0.11%2B1.21.1.jar'
 
 [update.modrinth]
 mod-id = 'AOAMhINn'
-version = 'kgny9dWp'
+version = 'lpyteeFb'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'AANobbMI'

@@ -1,18 +1,21 @@
-filename = 'better_mob_combat_reimagined-1.1.17.jar'
-name = 'Better Mob Combat - Reimagined'
-side = 'both'
-x-prismlauncher-dependencies = []
+filename = 'better_mob_combat_reimagined-1.1.22.jar'
+name = 'Better Mob Combat: Reimagined'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.1.17'
+x-prismlauncher-version-number = '1.1.22'
 
 [download]
-hash = '4e9df3663b20ef0c6f6711286461375b57bc66e3d8583cfed70a9d4ff3a3642143f291a856e3af6b1482ac78ff5fa8e3bbc9bd06130c8c4a8a1ca7ae7077aa93'
+hash = 'd4a3c9ac69a5b69ea86da2f39465927daa05917c8c35ae60f4459527bd9fb2481d0ba70e3dbc2d349d8031b0d42a8e2520a9ae0148ba37f4037a05735f5accc2'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/ZMyutZkx/versions/ZsFN2Hxu/better_mob_combat_reimagined-1.1.17.jar'
+url = 'https://cdn.modrinth.com/data/ZMyutZkx/versions/K621pNoE/better_mob_combat_reimagined-1.1.22.jar'
 
 [update.modrinth]
 mod-id = 'ZMyutZkx'
-version = 'ZsFN2Hxu'
+version = 'K621pNoE'
+
+[[x-prismlauncher-dependencies]]
+addonId = '5sy6g3kz'
+type = 'REQUIRED'

@@ -1,18 +1,18 @@
-filename = 'walllanterns-3.3.jar'
+filename = 'walllanterns-3.5.1.jar'
 name = 'Lanterns Belong on Walls'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.3+1.21.1-neoforge'
+x-prismlauncher-version-number = '3.5.1+1.21.1-neoforge'
 
 [download]
-hash = '723e91b06d4936ade6873158054a068f7791442e4f97afb1f4e2aecfabd1596f69b0b77b7f5363454beed6df5ba0e6a2d1ad2db3f35e1d967dc0680e53b94467'
+hash = '2c97734f80ff3aaef6085c4aeee144c2546eff2de15f35c5617c5ac5d7bdfe906adc4f07e6e74293bc63c435e9d44914234407de27fe134e050d0b9d68b530ce'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/V1CFwy2A/versions/uCNJACmT/walllanterns-3.3.jar'
+url = 'https://cdn.modrinth.com/data/V1CFwy2A/versions/SYlUMBPO/walllanterns-3.5.1.jar'
 
 [update.modrinth]
 mod-id = 'V1CFwy2A'
-version = 'uCNJACmT'
+version = 'SYlUMBPO'

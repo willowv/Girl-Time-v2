@@ -8,7 +8,7 @@ enableFallbackMeleeAnimations = true
 emptyHandedAttackDelayTicks = 6
 #Require line of sight for every target caught in an attack arc.
 requireLineOfSight = true
-#Allow a mob's attack arc to hit entities allied to that mob.
+#Allow a mob's attack arc to hit entities on its side: teammates, other hostile monsters when the attacker is hostile, and mobs of the same type. The mob's actual target is always hit.
 allowFriendlyFire = false
 #Maximum number of living entities one mob swing may hit.
 # Default: 8

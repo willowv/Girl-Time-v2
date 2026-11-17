@@ -1,25 +1,25 @@
-filename = 'remi-neoforge-1.21.1-4.8.1.jar'
-name = 'Reliable EMI (REMI)'
-side = 'client'
+filename = 'remi-neoforge-1.21.1-4.9.0.jar'
+name = 'Reliable EMI'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '4.8.1-1.21.1-neoforge'
+x-prismlauncher-version-number = '4.9.0-1.21.1-neoforge'
 
 [download]
-hash = '77ae812d1399f902a9a8debc167b34693b20c4625cabc422a0a2e8072f498ee08dcd8b3ba48e9dd15d89ec848b2a4bb972fd55d1a79fa94c985ff73ac184b4f1'
+hash = '11e02e9211dcbaaba901bd6ccbd01c1ec73c268aa21fd685bebb62dc0a5181669e7d03bc34972d94e615f64a79910f6acae9b18b2ae2a9af8db1566bb0355ec3'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/N9WucjHL/versions/pnPjAfuO/remi-neoforge-1.21.1-4.8.1.jar'
+url = 'https://cdn.modrinth.com/data/N9WucjHL/versions/yPFwnhDo/remi-neoforge-1.21.1-4.9.0.jar'
 
 [update.modrinth]
 mod-id = 'N9WucjHL'
-version = 'pnPjAfuO'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1eAoo2KR'
-type = 'REQUIRED'
+version = 'yPFwnhDo'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'fRiHVvU7'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
 type = 'REQUIRED'
