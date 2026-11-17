@@ -1,6 +1,6 @@
 [
     {
-        "action": "remove_loot",
+        "actions": ["remove_loot", "remove_recipe"],
         "items": [
             "minecraft:bundle",
             "aa4-atlas:antique_atlas",
@@ -25,7 +25,8 @@
             "travelersbackpack:diamond_tier_upgrade",
             "travelersbackpack:netherite_tier_upgrade",
             "minecraft:jukebox",
-            "supplementaries:quiver"
+            "supplementaries:quiver",
+            "bountiful:decree"
         ]
     }
 ]
