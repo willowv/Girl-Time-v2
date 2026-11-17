@@ -1,0 +1,17 @@
+{
+  "config_version": 2,
+  "client_tick_delay": 25,
+  "show_character_counter": "ALWAYS",
+  "welcome_message_shown": true,
+  "enable_read_more": true,
+  "read_more_threshold": 256,
+  "split_by_words": true,
+  "split_commands": [
+    "/me",
+    "/do",
+    "/try",
+    "/tell [player]",
+    "/w [player]",
+    "/msg [player]"
+  ]
+}
