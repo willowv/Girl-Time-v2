@@ -29,3 +29,8 @@ instance.cfg
 minecraft/command_history.txt
 minecraft/dynamic-data-pack-cache/*
 minecraft/dynamic-resource-pack-cache/*
+minecraft/config/spark/tmp/about.txt
+minecraft/config/spark/tmp-client/about.txt
+minecraft/config/spark/activity.json
+minecraft/config/spark/config.json
+minecraft/config/resourceful-config-web.json
