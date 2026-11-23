@@ -34,3 +34,4 @@ minecraft/config/spark/tmp-client/about.txt
 minecraft/config/spark/activity.json
 minecraft/config/spark/config.json
 minecraft/config/resourceful-config-web.json
+*.sparkprofile
