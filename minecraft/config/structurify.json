@@ -1,0 +1,972 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-11-19_13-38-51",
+  "general": {
+    "prevent_structure_overlap": true,
+    "overlap_padding": 1,
+    "enable_global_spacing_and_separation_modifier": true,
+    "global_spacing_and_separation_modifier": 2.0
+  },
+  "structure_namespaces": [
+    {
+      "name": "integrated_villages",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": true,
+      "min_distance_from_world_center": 2000,
+      "enable_max_distance_from_world_center": false,
+      "max_distance_from_world_center": 0
+    }
+  ],
+  "structures": [
+    {
+      "name": "nova_structures:illager_camp",
+      "blacklisted_biomes": [
+        "minecraft:river"
+      ]
+    },
+    {
+      "name": "nova_structures:remnant_bee_keeper",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:remnant_classic_village",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:remnant_desert_remnant",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:remnant_zombie_horse_ranch",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [
+    {
+      "name": "awesomedungeonocean:ocean_cage",
+      "is_disabled": true
+    },
+    {
+      "name": "awesomedungeonocean:ocean_quad",
+      "is_disabled": true
+    },
+    {
+      "name": "awesomedungeonocean:ocean_ruin_pillager",
+      "is_disabled": true
+    },
+    {
+      "name": "awesomedungeonocean:ocean_ruin_vanilla_temple",
+      "is_disabled": true
+    },
+    {
+      "name": "awesomedungeonocean:ocean_temple_quad",
+      "is_disabled": true
+    },
+    {
+      "name": "awesomedungeonocean:ocean_the_column_temple",
+      "is_disabled": true
+    },
+    {
+      "name": "awesomedungeonocean:ocean_warn_temple",
+      "is_disabled": true
+    },
+    {
+      "name": "betterdungeons:small_dungeons",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:abandoned_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:big_pale_house_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:big_pool",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:bone_remains",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:building_remains",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:cobweb_stilt_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:cozy_camp",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_big_house_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_campfire_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_forest_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_gold_pile_iron_golem",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_house_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_house_3",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_house_4",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_house_5_bed",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_house_5_path",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_log_tall_stumps",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_pine_cart1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_pine_cart_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_tree_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_wood_cart",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_wood_ghost_train",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_wood_logs",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:dead_wood_train_tracks",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:desert_big_house_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:desert_campfire",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:desert_cart_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:desert_gold_pile_with_land",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:desert_pine_cart2",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:emphyreal_wheat_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:empyreal_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:fallen_dead_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:fir_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:fire_camp_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:grave_yard",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:hell_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:hellbark_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:jacaranda_tree_wheat",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:jacaranda_well_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:jungle_campfire",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:jungle_gold_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:jungle_house_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:jungle_pine_cart1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:leafy_column",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:leafy_fallen_branch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:lodestone_circle",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_dead_log",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_empyrial",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_fir",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_hellbark",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_jacaranda",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_magic",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_mahogany",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_maple",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_origin_oak",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_palm",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_pine",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_redwood",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_umbram",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:log_pile_willow",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:lonely_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:lonely_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:magic_tree_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:magic_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:mahogany_leaves_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:mahogany_well_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:mahogany_wheat_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:maple_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:mini_watch_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:orange_maple_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:pine_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:pine_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:pine_wheat_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:pirate_stash_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:plainsandgrass_campfire",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:plainsandgrass_gold_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:plainsandgrass_house_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:plainsandgrass_pine_cart",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:plainsandgrass_pine_cart_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:redwood_leaves_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:rock_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:sacrafice_grounds",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:stable",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:stone_pillar",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:umbram_leaves_patch",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:umbran_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:watch_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mbs:wheat_feild_tall_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:astral_hideaway",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:enderbloom_grove",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:enderkeep_courtyard",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:enderwatch_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:endscraps",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:monolith",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:mystical_archway",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:placid_prairie",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:ruined_pillar",
+      "is_disabled": true
+    },
+    {
+      "name": "mes:starlight_voyager",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:arena",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:birch_river",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:calcite_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:castle_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:cherry_river",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:desert_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:frozen_pond",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:large_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:mangrove",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:muddy_water_hole",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:mushroom",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:nether_portal",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:palm_island",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:red_sand",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:small_deepslate_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:small_oak_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:small_pond",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:spruce_huts",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:trees",
+      "is_disabled": true
+    },
+    {
+      "name": "mss:white_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mtr:badlands_temple",
+      "is_disabled": true
+    },
+    {
+      "name": "mtr:stronghold",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:acacia_log_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:acacia_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:beach_bar",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:bee_dome",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:bench",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:big_oak_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:birch_log_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:birch_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:boulder",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:cart",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:cartographer_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:castle_ruins",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:cherry_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:crimson_enchanting_table",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:crystal",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dark_oak_log_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dark_oak_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_acacia",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_birch",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_cherry",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_dark_oak",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_mangrove",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_oak",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:dead_tree_spruce",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:desert_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:desert_pump",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:diorite_and_deepslate_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:diorite_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:duck",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:fire_camp",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:floating_islands",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:fox_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:gallows",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:haystack",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:horse_campsite",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:horse_pen",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:house",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:jungle_log_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:jungle_palm_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:jungle_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:lamp_chest",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:large_cart_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:large_cart_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:large_floating_island",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:large_mushroom",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:lecturn_garden",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:lil_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:medium_bamboo_cart",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:medium_igloo_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:medium_igloo_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:medium_oak_lantern",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:mine_with_campsite",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:mud_brick_house_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:mushroom_pond",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:mushroom_statue",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:mushroom_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:nether_devil",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:nether_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:oak_log_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:oak_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:ocean_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:other_wells",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:out_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:paths",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:prismarine_house_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:prismarine_house_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:railway",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:ruined_beacon",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:shed",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:small_igloo",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:small_oak_pond",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:small_ruin",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:small_swamp_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:small_tower_well",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:snowy_dog_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:snowy_fossil",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:spruce_log_pile",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:spruce_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:stalls",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:statue_ruins",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:stone_fountain",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:stone_rock",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:sunzi_gate",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:tall_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:villager_statue",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:windmill",
+      "is_disabled": true
+    },
+    {
+      "name": "mvs:wooden_wheat_farm",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:bunker",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:end_ship",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:shrine_tower",
+      "spacing": 1024,
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:underground_house",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:villages_birch",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:villages_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:villages_swamp",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:wells",
+      "is_disabled": true
+    },
+    {
+      "name": "nova_structures:wild_ruin",
+      "is_disabled": true
+    },
+    {
+      "name": "supplementaries:galleons",
+      "is_disabled": true
+    },
+    {
+      "name": "supplementaries:road_signs",
+      "is_disabled": true
+    }
+  ],
+  "structure_template_pools": []
+}
