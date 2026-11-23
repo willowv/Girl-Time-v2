@@ -1,5 +1,13 @@
 [
   {
+    "soundEventId": "minecraft:block.bamboo_wood_door.close",
+    "volumeScale": 25
+  },
+  {
+    "soundEventId": "minecraft:block.bamboo_wood_door.open",
+    "volumeScale": 26
+  },
+  {
     "action": "block",
     "soundEventId": "minecraft:block.water.ambient"
   },
