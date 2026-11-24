@@ -1,20 +1,20 @@
-filename = 'supplementaries-neoforge-1.21.1-3.7.2.jar'
+filename = 'supplementaries-1.21.1-4.1.4-neoforge.jar'
 name = 'Supplementaries'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.21.1-3.7.2'
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-4.1.4'
 
 [download]
-hash = '4ac49330508b9b367ba821a6d04e38377240f8baf3a6e2f095f1e8d9180b6ec78b3982add8c271b1451b53d64831819a82876892e4b282f61cd6bce177c263ff'
+hash = '13bee8c952bdcd3ad646da308b0b919be4bb35e19e33481cb9281d67279e63a638213a7064c0528709e4aceec2dea197ea360f0b4b83702e65b28f597bee7e96'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/fFEIiSDQ/versions/ALwhbINd/supplementaries-neoforge-1.21.1-3.7.2.jar'
+url = 'https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar'
 
 [update.modrinth]
 mod-id = 'fFEIiSDQ'
-version = 'ALwhbINd'
+version = 'JuYIXjpy'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'twkfQtEc'
