@@ -1,6 +1,6 @@
 [
     {
-        "action": "remove_info",
+        "actions": ["remove_info", "remove_creative"],
         "items": [
             "quark:lootr_spruce_chest",
             "quark:lootr_ancient_chest",
