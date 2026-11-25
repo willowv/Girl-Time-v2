@@ -1,6 +1,6 @@
 # Don't change this! Version used to track needed updates.
 version = 1
-slotMode = "DEFAULT_SLOT"
+slotMode = "UNIQUE_SLOT"
 hideDebugInfoInSurvival = false
 cancelElytraFlyingInLiquid = true
 preventElytraRightClickEquip = false
