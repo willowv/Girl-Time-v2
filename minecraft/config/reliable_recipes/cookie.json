@@ -1,0 +1,15 @@
+{
+    "id": "minecraft:cookie",
+    "type": "minecraft:crafting_shapeless",
+    "category": "food",
+    "ingredients": [
+        {"tag": "c:drinks/milk"},
+        {"item": "minecraft:sugar"},
+        {"tag": "c:flours"},
+        {"item": "minecraft:egg"},
+        {"item": "minecraft:cocoa_beans"}],
+    "result": {
+        "count": 8,
+        "id": "minecraft:cookie"
+    }
+}

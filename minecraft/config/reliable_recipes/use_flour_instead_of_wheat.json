@@ -1,0 +1,14 @@
+[
+  {
+    "action": "replace_input",
+    "output": ["farmersdelight:pie_crust", "farmersdelight:apple_pie", "farmersdelight:wheat_dough", "#c:foods/cookie", "minecraft:cake"],
+    "target": ["minecraft:wheat", "#c:crops/wheat"],
+    "replacement": "#c:flours"
+  },
+  {
+    "action": "replace_input",
+    "output": "minecraft:slime_ball",
+    "target": "create:dough",
+    "replacement": "#c:foods/dough"
+  }
+]

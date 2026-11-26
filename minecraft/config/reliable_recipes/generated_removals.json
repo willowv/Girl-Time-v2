@@ -1,0 +1,12 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": [
+      "minecraft:cake",
+      "create:crafting/curiosities/cake",
+      "quark:tweaks/crafting/utility/bent/cookie",
+      "minecraft:pumpkin_pie",
+      "farmersdelight:wheat_dough_from_egg"
+    ]
+  }
+]

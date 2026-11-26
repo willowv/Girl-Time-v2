@@ -2,6 +2,7 @@
     {
         "action": "remove",
         "items": [
+            "create:dough",
             "minecraft:shield",
             "travelersbackpack:diamond",
             "travelersbackpack:gold",

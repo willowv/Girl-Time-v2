@@ -1,0 +1,15 @@
+{
+    "id": "farmersdelight:sweet_berry_cookie",
+    "type": "minecraft:crafting_shapeless",
+    "category": "food",
+    "ingredients": [
+        {"tag": "c:drinks/milk"},
+        {"item": "minecraft:sugar"},
+        {"tag": "c:flours"},
+        {"item": "minecraft:egg"},
+        {"item": "minecraft:sweet_berries"}],
+    "result": {
+        "count": 8,
+        "id": "farmersdelight:sweet_berry_cookie"
+    }
+}

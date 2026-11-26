@@ -1,0 +1,15 @@
+{
+    "id": "farmersdelight:honey_cookie",
+    "type": "minecraft:crafting_shapeless",
+    "category": "food",
+    "ingredients": [
+        {"tag": "c:drinks/milk"},
+        {"item": "minecraft:sugar"},
+        {"tag": "c:flours"},
+        {"item": "minecraft:egg"},
+        {"item": "minecraft:honey_bottle"}],
+    "result": {
+        "count": 8,
+        "id": "farmersdelight:honey_cookie"
+    }
+}
