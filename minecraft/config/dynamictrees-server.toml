@@ -46,7 +46,7 @@
 	#Maximum harvesting hardness that can be calculated. Regardless of tree thickness.
 	# Default: 20.0
 	# Range: 1.0 ~ 200.0
-	maxTreeHardness = 20.0
+	maxTreeHardness = 200.0
 	#A multiplier of tree hardness. Higher values make trees slower to chop, lower values makes them faster to chop.
 	# Default: 1.0
 	# Range: 0.0078125 ~ 32.0
@@ -89,11 +89,11 @@
 	enableCanopyCrash = true
 	#Damage dealt to the axe item when cutting a tree down. VANILLA: Standard 1 Damage. THICKNESS: By Branch/Trunk Thickness. VOLUME: By Tree Volume.
 	#Allowed Values: VANILLA, THICKNESS, VOLUME
-	axeDamageMode = "THICKNESS"
+	axeDamageMode = "VOLUME"
 	#If enabled then trees will fall over when harvested
 	enableFallingTrees = true
 	#If enabled then trees will harm living entities when falling
-	enableFallingTreeDamage = true
+	enableFallingTreeDamage = false
 	#Multiplier for damage incurred by a falling tree
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
