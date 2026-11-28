@@ -1,6 +1,6 @@
 {
   "config_version": "2.0.43",
-  "config_datetime": "2026-11-19_13-38-51",
+  "config_datetime": "2026-11-26_11-15-00",
   "general": {
     "prevent_structure_overlap": true,
     "overlap_padding": 1,
@@ -12,9 +12,7 @@
       "name": "integrated_villages",
       "override_global_distance_from_world_center": true,
       "enable_min_distance_from_world_center": true,
-      "min_distance_from_world_center": 2000,
-      "enable_max_distance_from_world_center": false,
-      "max_distance_from_world_center": 0
+      "min_distance_from_world_center": 8000
     }
   ],
   "structures": [
@@ -73,6 +71,13 @@
     {
       "name": "betterdungeons:small_dungeons",
       "is_disabled": true
+    },
+    {
+      "name": "integrated_villages:regular_villages",
+      "spacing": 125,
+      "separation": 80,
+      "override_global_spacing_and_separation_modifier": true,
+      "placement_attempts": 2
     },
     {
       "name": "mbs:abandoned_house",
@@ -749,6 +754,10 @@
     {
       "name": "mvs:large_mushroom",
       "is_disabled": true
+    },
+    {
+      "name": "mvs:large_warped_tower",
+      "frequency": 0.25
     },
     {
       "name": "mvs:lecturn_garden",
