@@ -47,6 +47,7 @@
     "villager_profession": true,
     "mob_breeding": true,
     "entity_health.icons_per_line": 10,
+    "fluid_storage.potion_effects": "OFF",
     "total_enchantment_power": true,
     "potion_effects": true,
     "painting": true,
@@ -54,9 +55,6 @@
   },
   "enhancedcats": {
     "cat_stats": true
-  },
-  "jadeaddons": {
-    "equipment_requirement": ""
   },
   "jadeaddons.create": {
     "filter": true,
@@ -75,6 +73,23 @@
     "entity": true,
     "entity_variant": true
   },
+  "jade": {
+    "coordinates.rel": false,
+    "registry_name.special": false,
+    "block_states": false,
+    "distance": false,
+    "block_face": false,
+    "coordinates": false,
+    "registry_name": "OFF",
+    "block_properties": false,
+    "mod_name": false
+  },
+  "balm": {
+    "jade": true
+  },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
   "jadeaddons.lootr": {
     "info": true
   },
@@ -91,21 +106,13 @@
     "rooty": true,
     "branch": true
   },
-  "jade": {
-    "coordinates.rel": false,
-    "registry_name.special": false,
-    "block_states": false,
-    "distance": false,
-    "block_face": false,
-    "coordinates": false,
-    "registry_name": "OFF",
-    "block_properties": false,
-    "mod_name": false
-  },
   "waystones": {
     "waystone": true
   },
-  "balm": {
-    "jade": true
+  "girltimedata": {
+    "villager_bed": true,
+    "villager_activity": true,
+    "villager_meeting_point": true,
+    "poi_owner": true
   }
 }
