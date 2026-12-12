@@ -4,6 +4,7 @@
         "items": [
             "create:dough",
             "minecraft:shield",
+            "travelersbackpack:anvil_upgrade",
             "travelersbackpack:diamond",
             "travelersbackpack:gold",
             "travelersbackpack:emerald",
