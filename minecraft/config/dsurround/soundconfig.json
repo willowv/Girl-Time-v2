@@ -120,6 +120,10 @@
   },
   {
     "action": "cull",
+    "soundEventId": "minecraft:entity.wandering_trader.ambient"
+  },
+  {
+    "action": "cull",
     "soundEventId": "minecraft:entity.wither.death",
     "volumeScale": 10
   },
