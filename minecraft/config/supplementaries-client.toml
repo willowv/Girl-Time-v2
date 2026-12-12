@@ -12,7 +12,7 @@
 
 	[blocks.clock_block]
 		#Display 24h time format. False for 12h format
-		24h_format = true
+		24h_format = false
 
 	[blocks.pedestal]
 		#Enable displayed item spin
@@ -146,7 +146,7 @@
 	#unfunny
 	"I am very boring and I don't want any Easter Egg" = false
 	#Enable Quark style config button on main menu
-	configs_button = true
+	configs_button = false
 	#Make the config button open Moonlight's mod list, where every installed mod's config can be reached, instead of going straight to Supplementaries' own config
 	configs_button_opens_mod_list = true
 	#Config button Y offset

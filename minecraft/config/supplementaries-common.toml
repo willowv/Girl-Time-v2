@@ -293,7 +293,7 @@
 		wild_flax = true
 
 	[functional.lumisene]
-		enabled = true
+		enabled = false
 		#Gives the flammable effext also when merely stepping on lumisene. Turning this off if you think effects are not something that should be applied like that and just by drinking it.
 		# Default: 50
 		# Range: 0 ~ 10000
@@ -301,7 +301,7 @@
 
 		[functional.lumisene.lumisene_bottle]
 			#Enables lumisene bottles and the flammable effect and lumisene bottles. Turn off if you think its over the top and doesnt match with existing effects
-			enabled = true
+			enabled = false
 			#Duration of the flammable effect when you drink a lumisene bottle
 			# Default: 300
 			# Range: 0 ~ 10000
@@ -546,7 +546,7 @@
 		slots = 6
 
 	[tools.slice_map]
-		enabled = true
+		enabled = false
 		#Multiplier that will be applied by slice maps to lower their range compared to normal maps
 		# Default: 0.25
 		# Range: 0.0 ~ 1.0
@@ -588,7 +588,7 @@
 		exclusive_to_crossbows = false
 
 	[tools.flute]
-		enabled = true
+		enabled = false
 		#Allows flute to be unbound. Unbound flutes will search for pets in a radius and teleport them to the player
 		unbound = false
 		#Radius in which an unbound flute will search pets
@@ -660,22 +660,22 @@
 		# Range: 0.0 ~ 100.0
 		damageable_damage = 0.5
 		#Allows splash potions to be thrown by slingshots
-		allow_splash_potions = false
+		allow_splash_potions = true
 		#Allows bombs to be thrown by slingshots
-		allow_bombs = false
+		allow_bombs = true
 		#Allows fire charges to be thrown by slingshots
-		allow_fire_charges = false
+		allow_fire_charges = true
 		#Allows snowballs to be thrown by slingshots
-		allow_snowballs = false
+		allow_snowballs = true
 		#Allows enderpearls to be thrown by slingshots
-		allow_enderpearls = false
+		allow_enderpearls = true
 
 	[tools.antique_ink]
 		enabled = true
 
 	[tools.enchantments]
 		#Slingshot projectiles ignore gravity
-		stasis = false
+		stasis = true
 		#Quivers and lunch baskets pick a random slot
 		whimsy = false
 		#Quivers and lunch baskets cycle to the next slot
