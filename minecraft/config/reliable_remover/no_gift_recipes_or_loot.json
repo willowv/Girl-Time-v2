@@ -10,6 +10,7 @@
             "supplementaries:quiver",
             "explorerscompass:explorerscompass",
             "naturescompass:naturescompass",
+            "travelersbackpack:blank_upgrade",
             "travelersbackpack:crafting_upgrade",
             "travelersbackpack:furnace_upgrade",
             "travelersbackpack:blast_furnace_upgrade",
@@ -25,7 +26,12 @@
             "travelersbackpack:gold_tier_upgrade",
             "travelersbackpack:diamond_tier_upgrade",
             "travelersbackpack:netherite_tier_upgrade",
-            "minecraft:jukebox",
+            "minecraft:jukebox"
+        ]
+    },
+    {
+        "actions": ["remove_recipe"],
+        "items": [
             "bountiful:decree"
         ]
     }
