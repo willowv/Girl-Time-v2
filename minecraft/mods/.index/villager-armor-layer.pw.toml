@@ -1,0 +1,19 @@
+filename = 'villagerarmor-6.0.0.jar'
+name = 'Villager Armor Layer'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '6.0.0'
+
+[download]
+hash = 'ce0e03c4e9905f2887271e51f79e3246ea69d09f01fb7dac99648137739c24143de82fa93b16be057abc62883fb768df170441bda3a578e308f236430e7ca192'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/eTGQghnD/versions/qUfUbEOY/villagerarmor-6.0.0.jar'
+
+[update.modrinth]
+mod-id = 'eTGQghnD'
+version = 'qUfUbEOY'
