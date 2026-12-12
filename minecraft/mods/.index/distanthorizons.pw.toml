@@ -1,18 +1,19 @@
-filename = 'DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar'
+filename = 'DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar'
 name = 'Distant Horizons'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.3.3-1.21.1'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.4.1-1.21.1'
 
 [download]
-hash = 'd14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed'
+hash = '42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar'
+url = 'https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar'
 
 [update.modrinth]
 mod-id = 'uCdwusMi'
-version = '9w34y8ai'
+version = 'BoqqUsRP'
