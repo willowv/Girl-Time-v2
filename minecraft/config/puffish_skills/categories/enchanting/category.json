@@ -7,5 +7,6 @@
 			"item": "enchanting_table"
 		}
 	},
+	"description": "Improve these magical abilities by taking magic damage, killing enemies with magic damage, enchanting, using ender pearls and potions, and curing zombie villagers.",
 	"background": "textures/gui/advancements/backgrounds/end.png"
 }

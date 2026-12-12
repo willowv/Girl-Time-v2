@@ -1,7 +1,7 @@
 {
 	"stealth": {
 		"title": "Stealth",
-		"description": "Make it harder for enemies to detect you.",
+		"description": "Decreases the base detection range of enemies by 8%.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -13,7 +13,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:stealth",
-					"value": 0.16,
+					"value": 0.08,
 					"operation": "multiply_base"
 				}
 			}
@@ -21,7 +21,7 @@
 	},
 	"dodge_chance": {
 		"title": "Evasion",
-		"description": "Improve the odds of avoiding incoming attacks.",
+		"description": "Increase absolute dodge chance by 3%.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -41,7 +41,7 @@
 	},
 	"arrow_speed": {
 		"title": "Archery",
-		"description": "Shoot arrows further, faster, with more force.",
+		"description": "Fire arrows with 5% more base velocity, increasing damage and range.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -61,7 +61,7 @@
 	},
 	"draw_speed": {
 		"title": "Focus",
-		"description": "Improve the speed with which you can load and aim your weapon.",
+		"description": "Increase base draw speed by 5%.",
 		"icon": {
 			"type": "item",
 			"data": {

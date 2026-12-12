@@ -1,7 +1,7 @@
 {
 	"damage": {
-		"title": "Beast Damage",
-		"description": "Increase damage dealt by tamed creatures.",
+		"title": "Tactical Training",
+		"description": "Increase base damage dealt by tamed creatures by 5%.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -20,8 +20,8 @@
 		]
 	},
 	"resistance": {
-		"title": "Beast Resilience",
-		"description": "Decrease damage taken by tamed creatures.",
+		"title": "Agility Training",
+		"description": "Decrease base damage taken by tamed creatures by 5%.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -41,7 +41,7 @@
 	},
 	"speed": {
 		"title": "Riding",
-		"description": "Ride your horse faster.",
+		"description": "Increase base mount speed by 2%.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -80,6 +80,12 @@
 				"data": {
 					"command": "/give @s friendsforlife:collar"
 				}
+			},
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"command": "/give @s minecraft:name_tag"
+				}
 			}
 		]
 	},
@@ -97,6 +103,12 @@
 				"type": "puffish_skills:command",
 				"data": {
 					"command": "/give @s friendsforlife:collar"
+				}
+			},
+			{
+				"type": "puffish_skills:command",
+				"data": {
+					"command": "/give @s minecraft:name_tag"
 				}
 			}
 		]
@@ -139,7 +151,7 @@
 	},
 	"dog_food": {
 		"title": "Gift of the Farmer's Dog",
-		"description": "Some tasty meals for your best friend.",
+		"description": "Some 5 tasty meals for your best friend.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -157,7 +169,7 @@
 	},
 	"horse_food": {
 		"title": "Gift of the Horse's Mouth",
-		"description": "Some tasty meals for your best friend.",
+		"description": "Some 5 tasty meals for your best friend.",
 		"icon": {
 			"type": "item",
 			"data": {

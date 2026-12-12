@@ -7,5 +7,6 @@
 			"item": "iron_sword"
 		}
 	},
+	"description": "Improve these melee skills by killing with close combat.",
 	"background": "textures/gui/advancements/backgrounds/stone.png"
 }

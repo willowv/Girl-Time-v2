@@ -48,7 +48,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "irons_rpg_tweaks:natural_regen_speed",
+					"attribute": "puffish_attributes:natural_regeneration",
 					"value": 0.02,
 					"operation": "multiply_base"
 				}
@@ -153,55 +153,41 @@
 		]
 	},
 	"iron_gift": {
-		"title": "Gift of Iron",
-		"description": "Get 20x iron ingots.",
+		"title": "Earth's Embrace",
+		"description": "Gain 5% life steal on physical damage dealt.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_ingot"
+				"item": "minecraft:wither_rose"
 			}
 		},
 		"rewards": [
 			{
-				"type": "puffish_skills:command",
+				"type": "puffish_skills:attribute",
 				"data": {
-					"command": "/give @s minecraft:iron_ingot 20"
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.05,
+					"operation": "multiply_total"
 				}
 			}
 		]
 	},
 	"food_gift": {
-		"title": "Gift of Food",
-		"description": "Get 20x steaks.",
+		"title": "Voracious Appetite",
+		"description": "Decrease the amount of time it takes to eat or drink by 33%.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:cooked_beef"
+				"item": "farmersdelight:sweet_berry_cookie"
 			}
 		},
 		"rewards": [
 			{
-				"type": "puffish_skills:command",
+				"type": "puffish_skills:attribute",
 				"data": {
-					"command": "/give @s minecraft:cooked_beef 20"
-				}
-			}
-		]
-	},
-	"bundle": {
-		"title": "Gift of the Collector",
-		"description": "Get a special dyeable bag for holding bits and bobs.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:bundle"
-			}
-		},
-		"rewards": [
-			{
-				"type": "puffish_skills:command",
-				"data": {
-					"command": "/give @s minecraft:bundle"
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 1.5,
+					"operation": "multiply_base"
 				}
 			}
 		]

@@ -2,24 +2,24 @@
 	"experience_per_level": {
 		"type": "expression",
 		"data": {
-			"expression": "min(100000 * (1 + 0.2 * level), 400000)"
+			"expression": "min(100000 * (1.1 ^ level), 500000)"
 		}
 	},
 	"sources": [
 		{
-			"type": "puffish_skills:deal_damage",
+			"type": "puffish_skills:kill_entity",
 			"data": {
 				"tamed": "only",
 				"variables": {
-					"damage": {
+					"xp": {
 						"operations": [
 							{
-								"type": "get_dealt_damage"
+								"type": "get_dropped_experience"
 							}
 						]
 					}
 				},
-				"experience": "damage * 1000"
+				"experience": "xp * 3000"
 			}
 		},
 		{

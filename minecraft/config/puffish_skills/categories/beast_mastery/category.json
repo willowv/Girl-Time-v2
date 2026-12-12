@@ -7,5 +7,6 @@
 			"item": "bone"
 		}
 	},
+	"description": "Improve these animal handling skills by breeding, taming, riding, and fighting alongside animals.",
 	"background": "textures/gui/advancements/backgrounds/husbandry.png"
 }

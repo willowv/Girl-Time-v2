@@ -7,5 +7,6 @@
 			"item": "bow"
 		}
 	},
+	"description": "Improve these hunting skills by killing with projectile weapons.",
 	"background": "textures/gui/advancements/backgrounds/husbandry.png"
 }

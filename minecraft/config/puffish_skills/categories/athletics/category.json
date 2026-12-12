@@ -7,5 +7,6 @@
 			"effect": "dolphins_grace"
 		}
 	},
+	"description": "Improve these physical abilities by mining, sprinting, and swimming.",
 	"background": "textures/gui/advancements/backgrounds/stone.png"
 }

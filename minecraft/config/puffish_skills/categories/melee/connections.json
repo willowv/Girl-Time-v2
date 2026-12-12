@@ -1,44 +1,4 @@
 {
-	"exclusive": {
-		"bidirectional": [
-			[
-				"xfwkkegrmplh0l1g",
-				"3mfeojotnxxks4yf"
-			],
-			[
-				"3mfeojotnxxks4yf",
-				"0kn328rmwdlegzfm"
-			],
-			[
-				"0kn328rmwdlegzfm",
-				"brycx5cmm3abf40l"
-			],
-			[
-				"brycx5cmm3abf40l",
-				"xfwkkegrmplh0l1g"
-			],
-			[
-				"brycx5cmm3abf40l",
-				"3mfeojotnxxks4yf"
-			],
-			[
-				"xfwkkegrmplh0l1g",
-				"0kn328rmwdlegzfm"
-			],
-			[
-				"5q5339m1sxunsxyv",
-				"1n8k63ra8xr0jn97"
-			],
-			[
-				"1n8k63ra8xr0jn97",
-				"6tn68g7iqykbwygv"
-			],
-			[
-				"6tn68g7iqykbwygv",
-				"5q5339m1sxunsxyv"
-			]
-		]
-	},
 	"normal": {
 		"unidirectional": [
 			[
@@ -104,6 +64,24 @@
 			[
 				"sjxfhkh008mjq4d3",
 				"1pxh4kj2k9oueiy3"
+			]
+		],
+		"bidirectional": [
+			[
+				"umm1xfyivpcx7jrp",
+				"70oas4eqh3z90hf2"
+			],
+			[
+				"70oas4eqh3z90hf2",
+				"ybfo41wj6vic395y"
+			],
+			[
+				"ybfo41wj6vic395y",
+				"sbriw150q2maam4t"
+			],
+			[
+				"sbriw150q2maam4t",
+				"jz7bzjfv5y5ana58"
 			]
 		]
 	}

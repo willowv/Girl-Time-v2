@@ -1,7 +1,7 @@
 {
 	"magic_resistance": {
 		"title": "Magic Resistance",
-		"description": "Take less damage from harmful magic, like potions and tipped arrows.",
+		"description": "Take 10% less base damage from harmful magic, like potions and tipped arrows.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -21,7 +21,7 @@
 	},
 	"magic_damage": {
 		"title": "Magic Damage",
-		"description": "Deal more damage with magic items like potions and tipped arrows.",
+		"description": "Deal 10% more damage with magic items like potions and tipped arrows.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -33,27 +33,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_damage",
-					"value": 0.05,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
-	"repair_cost": {
-		"title": "Tinkering",
-		"description": "Reduce the amount of experience required to repair magic equipment.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "anvil"
-			}
-		},
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:repair_cost",
-					"value": -0.1,
+					"value": 0.1,
 					"operation": "multiply_base"
 				}
 			}
@@ -61,7 +41,7 @@
 	},
 	"experience": {
 		"title": "Soul Sink",
-		"description": "Absorb more magic from experience orbs.",
+		"description": "Increase base experience gain by 4%.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -73,7 +53,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:experience",
-					"value": 0.1,
+					"value": 0.04,
 					"operation": "multiply_base"
 				}
 			}
@@ -81,7 +61,7 @@
 	},
 	"anvil": {
 		"title": "Gift of the Forge God",
-		"description": "Get a brand new anvil.",
+		"description": "Get an anvil.",
 		"icon": {
 			"type": "item",
 			"data": {

@@ -2,7 +2,7 @@
 	"experience_per_level": {
 		"type": "expression",
 		"data": {
-			"expression": "min(50000 * (1 + 0.1 * level), 400000)"
+			"expression": "min(50000 * (1.1 ^ level), 250000)"
 		}
 	},
 	"sources": [
@@ -27,7 +27,7 @@
 				"experience": [
 					{
 						"condition":"is_mineable",
-						"expression": "100"
+						"expression": "150"
 					}
 				]
 			}
@@ -36,19 +36,6 @@
 			"type": "puffish_skills:increase_stat",
 			"data": {
 				"variables": {
-					"is_jump": {
-						"operations": [
-							{
-								"type": "get_stat"
-							},
-							{
-								"type": "puffish_skills:test",
-								"data": {
-									"stat": "minecraft.custom:minecraft.jump"
-								}
-							}
-						]
-					},
 					"is_swim": {
 						"operations": [
 							{
@@ -75,19 +62,6 @@
 							}
 						]
 					},
-					"is_climb": {
-						"operations": [
-							{
-								"type": "get_stat"
-							},
-							{
-								"type": "puffish_skills:test",
-								"data": {
-									"stat": "minecraft.custom:minecraft.climb_one_cm"
-								}
-							}
-						]
-					},
 					"amount": {
 						"operations": [
 							{
@@ -102,16 +76,8 @@
 						"expression": "amount"
 					},
 					{
-						"condition": "is_climb",
-						"expression": "amount"
-					},
-					{
 						"condition": "is_sprint",
 						"expression": "amount"
-					},
-					{
-						"condition": "is_jump",
-						"expression": "100"
 					}
 				]
 			}

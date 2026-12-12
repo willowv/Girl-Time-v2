@@ -5,76 +5,52 @@
 		"y": -32,
 		"root": true
 	},
-	"z5sqif9wwi5pd9f7": {
-		"definition": "repair_cost",
-		"x": -96,
-		"y": -32,
-		"root": true
-	},
-	"c2u8otxcy8z0po4c": {
-		"definition": "repair_cost",
-		"x": -64,
-		"y": -96,
-		"root": true
-	},
 	"fl3p7dijvybxpfuo": {
 		"definition": "experience",
-		"x": 96,
-		"y": -32,
+		"x": 64,
+		"y": 96,
 		"root": true
 	},
 	"0axsh44vh4b6qhvp": {
 		"definition": "experience",
-		"x": 64,
-		"y": -96,
-		"root": true
-	},
-	"swooxau1t9sbnwt7": {
-		"definition": "magic_resistance",
 		"x": 96,
 		"y": 32,
 		"root": true
 	},
+	"swooxau1t9sbnwt7": {
+		"definition": "magic_resistance",
+		"x": -32,
+		"y": -96,
+		"root": true
+	},
 	"izgvi756p4wf5e02": {
 		"definition": "magic_resistance",
-		"x": 64,
-		"y": 96,
+		"x": 32,
+		"y": -96,
 		"root": true
 	},
 	"1kbz4c2y2cj4251e": {
 		"definition": "magic_resistance",
-		"x": 128,
-		"y": 96,
+		"x": 0,
+		"y": -160,
 		"root": false
 	},
 	"rdvhh6tqd8omhs3d": {
 		"definition": "magic_resistance",
-		"x": 192,
-		"y": 192,
-		"root": false
-	},
-	"lyv9tt6knin1u6ud": {
-		"definition": "repair_cost",
-		"x": -128,
-		"y": -96,
-		"root": false
-	},
-	"e9on7mysfec9w6vs": {
-		"definition": "repair_cost",
-		"x": -192,
-		"y": -192,
+		"x": 0,
+		"y": -224,
 		"root": false
 	},
 	"v8f7j6wju36rcdua": {
 		"definition": "experience",
 		"x": 128,
-		"y": -96,
+		"y": 96,
 		"root": false
 	},
 	"o2timc20kapftqzl": {
 		"definition": "experience",
 		"x": 192,
-		"y": -192,
+		"y": 128,
 		"root": false
 	},
 	"403ek44q6kl2r70k": {
@@ -98,7 +74,7 @@
 	"0x0wsjuoq16wuu7v": {
 		"definition": "magic_damage",
 		"x": -192,
-		"y": 192,
+		"y": 128,
 		"root": false
 	},
 	"etst3683j6to6gtx": {

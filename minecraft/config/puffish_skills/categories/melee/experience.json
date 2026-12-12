@@ -2,7 +2,7 @@
 	"experience_per_level": {
 		"type": "expression",
 		"data": {
-			"expression": "min(100 * (1 + 0.2 * level), 400)"
+			"expression": "min(100 * (1.1 ^ level), 500)"
 		}
 	},
 	"sources": [
