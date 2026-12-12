@@ -1,10 +1,12 @@
 {
-    "name": "Hormone Replacement",
+	"name": "Hormone Replacement",
 	"objectives": [
-		"_estrogen_objs",
-		"_all_objs"
+		"_estrogen_objs"
 	],
 	"rewards": [
 		"_all_rews"
-	]
+	],
+	"canWanderBuy": false,
+	"canSpawn": false,
+	"canReveal": false
 }

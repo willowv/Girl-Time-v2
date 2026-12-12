@@ -1,0 +1,12 @@
+{
+	"name": "Vengeance",
+	"objectives": [
+		"pillager_obj"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canSpawn": false,
+	"canReveal": false,
+	"canWanderBuy": false
+}

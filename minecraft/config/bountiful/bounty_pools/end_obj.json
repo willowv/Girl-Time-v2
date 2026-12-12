@@ -1,0 +1,55 @@
+{
+	"weightMult": 5,
+	"content": {
+		"end_obj_end_enderman": {
+			"type": "entity",
+			"rarity": "UNCOMMON",
+			"content": "endermanoverhaul:end_enderman",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 4000
+		},
+		"end_obj_end_island_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:end_islands_enderman",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 4000
+		},
+		"end_obj_shulker": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "minecraft:shulker",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 4000
+		},
+		"end_obj_chorus_fruit": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:chorus_fruit",
+			"amount": {
+				"min": 8,
+				"max": 32
+			},
+			"unitWorth": 300
+		},
+		"end_obj_popped_chorus_fruit": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:popped_chorus_fruit",
+			"amount": {
+				"min": 8,
+				"max": 32
+			},
+			"unitWorth": 400
+		}
+	}
+}

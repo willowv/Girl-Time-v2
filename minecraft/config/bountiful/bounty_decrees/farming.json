@@ -1,10 +1,11 @@
 {
-    "name":"Farming",
+	"name": "Crops",
 	"objectives": [
-		"farmer_objs",
-		"_all_objs"
+		"crops_obj"
 	],
 	"rewards": [
 		"_all_rews"
-	]
+	],
+	"canWanderBuy": false,
+	"canSpawn": false
 }

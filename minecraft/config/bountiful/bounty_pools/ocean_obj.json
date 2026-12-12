@@ -1,0 +1,97 @@
+{
+	"weightMult": 9,
+	"content": {
+		"ocean_obj_drowned": {
+			"type": "entity",
+			"rarity": "COMMON",
+			"content": "minecraft:drowned",
+			"amount": {
+				"min": 4,
+				"max": 16
+			},
+			"unitWorth": 1000
+		},
+		"ocean_obj_guardian": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "minecraft:guardian",
+			"amount": {
+				"min": 4,
+				"max": 6
+			},
+			"unitWorth": 3000,
+			"repRequired": 1
+		},
+		"ocean_obj_elder_guardian": {
+			"type": "entity",
+			"rarity": "LEGENDARY",
+			"content": "minecraft:elder_guardian",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 16000,
+			"repRequired": 3
+		},
+		"ocean_obj_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:ocean_creeper",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 5000
+		},
+		"ocean_obj_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:coral_enderman",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 5000
+		},
+		"ocean_obj_pufferfish": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "minecraft:pufferfish_bucket",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2500
+		},
+		"ocean_obj_tropical": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:tropical_fish_bucket",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1000
+		},
+		"ocean_obj_nautilus_shell": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "minecraft:nautilus_shell",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 5000
+		},
+		"ocean_obj_trident": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "minecraft:trident",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 5000
+		}
+	}
+}

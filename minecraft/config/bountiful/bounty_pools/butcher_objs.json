@@ -1,127 +1,54 @@
-
 {
+	"weightMult": 5,
 	"replace": true,
-    "content": {
-
+	"content": {
 		"butcher_obj_porkchop": {
 			"type": "item",
-			"content": "minecraft:porkchop",
+			"content": "farmersdelight:bacon",
 			"amount": {
-				"min": 1,
-				"max": 16
+				"min": 10,
+				"max": 32
 			},
-			"unitWorth": 186
+			"unitWorth": 100
 		},
-
 		"butcher_obj_ham": {
 			"type": "item",
 			"content": "farmersdelight:ham",
 			"amount": {
-				"min": 1,
-				"max": 16
+				"min": 4,
+				"max": 8
 			},
-			"unitWorth": 240
+			"unitWorth": 500,
+			"rarity": "UNCOMMON"
 		},
-
 		"butcher_obj_chicken": {
 			"type": "item",
-			"content": "minecraft:chicken",
+			"content": "farmersdelight:chicken_cuts",
 			"amount": {
-				"min": 1,
-				"max": 16
-			},
-			"unitWorth": 186
-		},
-
-		"butcher_obj_egg": {
-			"type": "item",
-			"rarity": "UNCOMMON",
-			"content": "minecraft:egg",
-			"amount": {
-				"min": 1,
-				"max": 16
-			},
-			"unitWorth": 70
-		},
-
-		"butcher_obj_mutton": {
-			"type": "item",
-			"rarity": "UNCOMMON",
-			"content": "minecraft:mutton",
-			"amount": {
-				"min": 1,
-				"max": 16
-			},
-			"unitWorth": 186
-		},
-
-		"butcher_obj_beef": {
-			"type": "item",
-			"rarity": "UNCOMMON",
-			"content": "minecraft:beef",
-			"amount": {
-				"min": 1,
-				"max": 16
-			},
-			"unitWorth": 186
-		},
-
-		"butcher_obj_coal": {
-            "type": "item",
-            "rarity": "COMMON",
-            "content": "minecraft:charcoal",
-            "amount": {
-                "min": 1,
-                "max": 32
-            },
-            "unitWorth": 100
-        },
-
-		"butcher_obj_bread": {
-			"type": "item",
-			"rarity": "RARE",
-			"content": "minecraft:bread",
-			"amount": {
-				"min": 1,
+				"min": 10,
 				"max": 32
 			},
-			"unitWorth": 160
+			"unitWorth": 100
 		},
-
-		"butcher_obj_honey": {
+		"butcher_obj_mutton": {
 			"type": "item",
-			"rarity": "EPIC",
-			"content": "minecraft:honey_bottle",
+			"rarity": "COMMON",
+			"content": "farmersdelight:mutton_chops",
 			"amount": {
-				"min": 1,
-				"max": 12
+				"min": 10,
+				"max": 32
 			},
-			"unitWorth": 559
+			"unitWorth": 100
 		},
-
-		"butcher_obj_sweet_berries": {
+		"butcher_obj_beef": {
 			"type": "item",
-			"rarity": "EPIC",
-			"content": "minecraft:sweet_berries",
+			"rarity": "COMMON",
+			"content": "farmersdelight:beef_patty",
 			"amount": {
-				"min": 1,
-				"max": 64
+				"min": 10,
+				"max": 32
 			},
-			"unitWorth": 112
-		},
-
-		"butcher_obj_iron_knife": {
-			"type": "item",
-			"rarity": "LEGENDARY",
-			"content": "farmersdelight:iron_knife",
-			"amount": {
-				"min": 1,
-				"max": 2
-			},
-			"unitWorth": 1118
+			"unitWorth": 100
 		}
-
 	}
-
-
 }

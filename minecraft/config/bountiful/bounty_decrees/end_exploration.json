@@ -1,0 +1,12 @@
+{
+	"name": "End exploration",
+	"objectives": [
+		"end_obj"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canSpawn": false,
+	"canReveal": false,
+	"canWanderBuy": false
+}

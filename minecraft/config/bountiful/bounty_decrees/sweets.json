@@ -1,0 +1,12 @@
+{
+	"name": "Sweets",
+	"objectives": [
+		"sweets_obj"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canWanderBuy": false,
+	"canSpawn": false,
+	"canReveal": false
+}

@@ -1,0 +1,75 @@
+{
+	"weightMult": 7,
+	"content": {
+		"cave_obj_salad": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "farmersdelight:gleaming_salad_block",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 5000
+		},
+		"cave_obj_cave_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:cave_creeper",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 5000
+		},
+		"cave_obj_dripstone_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:dripstone_creeper",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 5000
+		},
+		"cave_obj_cave_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:cave_enderman",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 5000
+		},
+		"cave_obj_forgotten": {
+			"type": "entity",
+			"rarity": "EPIC",
+			"content": "quark:forgotten",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 10000
+		},
+		"cave_obj_stoneling": {
+			"type": "entity",
+			"rarity": "EPIC",
+			"content": "quark:stoneling",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 10000
+		},
+		"cave_obj_redstone": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "minecraft:redstone_block",
+			"amount": {
+				"min": 16,
+				"max": 32
+			},
+			"unitWorth": 200
+		}
+	}
+}

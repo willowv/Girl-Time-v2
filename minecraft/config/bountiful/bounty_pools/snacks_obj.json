@@ -1,0 +1,55 @@
+{
+	"weightMult": 5,
+	"content": {
+		"snacks_obj_snacks": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "#farmersdelight:snacks",
+			"amount": {
+				"min": 2,
+				"max": 4
+			},
+			"unitWorth": 1000
+		},
+		"snacks_obj_snacks_bulk": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "#farmersdelight:snacks",
+			"amount": {
+				"min": 4,
+				"max": 16
+			},
+			"unitWorth": 1000
+		},
+		"snacks_obj_cider": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "farmersdelight:apple_cider",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 1000
+		},
+		"snacks_obj_tea": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "create:builders_tea",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 1000
+		},
+		"snacks_obj_juice": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "farmersdelight:melon_juice",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 1000
+		}
+	}
+}

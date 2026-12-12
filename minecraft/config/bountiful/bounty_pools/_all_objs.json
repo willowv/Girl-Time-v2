@@ -1,96 +1,439 @@
 {
+	"weightMult": 35,
 	"replace": true,
-    "content": {
-		"all_obj_emeralds": {
-            "type": "item",
-			"rarity": "EPIC",
-            "content": "minecraft:emerald",
-            "amount": {
-                "min": 1,
-                "max": 64
-            },
-            "unitWorth": 1000
-        },
-
-		"all_obj_emerald_hoard": {
-            "type": "item",
-			"rarity": "LEGENDARY",
-            "content": "minecraft:emerald_block",
-            "amount": {
-                "min": 7,
-                "max": 64
-            },
-            "unitWorth": 9000
-        },
-
-		"all_obj_bricks": {
-			"type": "item",
+	"content": {
+		"all_obj_zombie": {
+			"type": "entity",
 			"rarity": "COMMON",
-			"content": "minecraft:bricks",
+			"content": "minecraft:zombie",
 			"amount": {
-				"min": 8,
-				"max": 24
-			},
-			"unitWorth": 60
-		},
-
-		"all_obj_lumber_any": {
-			"name": "Lumber",
-			"type": "item_tag",
-			"rarity": "COMMON",
-			"content": "minecraft:logs",
-			"amount": {
-				"min": 8,
+				"min": 4,
 				"max": 16
 			},
-			"unitWorth": 169
+			"unitWorth": 1000
 		},
-
-		"all_obj_terracotta_random": {
-			"type": "item",
-			"rarity": "UNCOMMON",
-			"content": "#minecraft:terracotta",
+		"all_obj_husk": {
+			"type": "entity",
+			"rarity": "COMMON",
+			"content": "minecraft:husk",
 			"amount": {
-				"min": 32,
-				"max": 64
+				"min": 4,
+				"max": 16
 			},
-			"unitWorth": 42
+			"unitWorth": 1000,
+			"biomes": [
+				"#c:is_desert",
+				"biomesoplenty:lush_savanna",
+				"biomesoplenty:wasteland"
+			]
 		},
-
-		"all_obj_flowers_random": {
-			"type": "item",
-			"rarity": "UNCOMMON",
-			"content": "#minecraft:flowers",
+		"all_obj_skeleton": {
+			"type": "entity",
+			"rarity": "COMMON",
+			"content": "minecraft:skeleton",
 			"amount": {
-				"min": 12,
-				"max": 24
+				"min": 4,
+				"max": 8
 			},
-			"unitWorth": 38
+			"unitWorth": 1500
 		},
-
-		"all_obj_saplings_random": {
-			"type": "item",
-			"rarity": "UNCOMMON",
-			"content": "#minecraft:saplings",
-			"amount": {
-				"min": 12,
-				"max": 24
-			},
-			"unitWorth": 38
-		},
-
-		"all_obj_lanterns": {
-			"type": "item",
+		"all_obj_creeper": {
+			"type": "entity",
 			"rarity": "RARE",
-			"content": "minecraft:lantern",
+			"content": "minecraft:creeper",
 			"amount": {
 				"min": 1,
 				"max": 4
 			},
-			"unitWorth": 350
+			"unitWorth": 2000
+		},
+		"all_obj_badlands_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:badlands_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_badlands"
+			]
+		},
+		"all_obj_bamboo_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:bamboo_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_jungle"
+			]
+		},
+		"all_obj_beach_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:beach_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_beach"
+			]
+		},
+		"all_obj_birch_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:birch_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_birch_forest"
+			]
+		},
+		"all_obj_dark_oak_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:dark_oak_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_dark_forest"
+			]
+		},
+		"all_obj_desert_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:desert_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_desert"
+			]
+		},
+		"all_obj_hills_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:hills_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_hill"
+			]
+		},
+		"all_obj_jungle_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:jungle_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_jungle"
+			]
+		},
+		"all_obj_mushroom_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:mushroom_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_mushroom"
+			]
+		},
+		"all_obj_savannah_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:savannah_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_savanna"
+			]
+		},
+		"all_obj_snowy_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:snowy_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_snowy"
+			]
+		},
+		"all_obj_spruce_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:spruce_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_taiga"
+			]
+		},
+		"all_obj_swamp_creeper": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "creeperoverhaul:swamp_creeper",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 2000,
+			"biomes": [
+				"#c:is_swamp"
+			]
+		},
+		"all_obj_pillager": {
+			"type": "entity",
+			"rarity": "UNCOMMON",
+			"content": "minecraft:pillager",
+			"amount": {
+				"min": 2,
+				"max": 8
+			},
+			"unitWorth": 1500
+		},
+		"all_obj_spider": {
+			"type": "entity",
+			"rarity": "COMMON",
+			"content": "minecraft:spider",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 1000
+		},
+		"all_obj_cave_spider": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "minecraft:cave_spider",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 800
+		},
+		"all_obj_bogged": {
+			"type": "entity",
+			"rarity": "COMMON",
+			"content": "minecraft:bogged",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 1500,
+			"biomes": [
+				"minecraft:swamp",
+				"minecraft:mangrove_swamp"
+			]
+		},
+		"all_obj_stray": {
+			"type": "entity",
+			"rarity": "COMMON",
+			"content": "minecraft:stray",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 1750,
+			"biomes": [
+				"minecraft:snowy_plains",
+				"minecraft:ice_spikes",
+				"#c:is_snowy"
+			]
+		},
+		"all_obj_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "minecraft:enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000
+		},
+		"all_obj_badlands_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:badlands_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:badlands_spawns"
+			]
+		},
+		"all_obj_dark_oak_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:dark_oak_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:dark_oak_spawns"
+			]
+		},
+		"all_obj_desert_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:desert_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:desert_spawns"
+			]
+		},
+		"all_obj_flower_fields_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:flower_fields_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:flower_fields_spawns"
+			]
+		},
+		"all_obj_ice_spikes_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:ice_spikes_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:ice_spikes_spawns"
+			]
+		},
+		"all_obj_mushroom_fields_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:mushroom_fields_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:mushroom_fields_spawns"
+			]
+		},
+		"all_obj_savanna_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:savanna_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:savanna_spawns"
+			]
+		},
+		"all_obj_snowy_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:snowy_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:snowy_spawns"
+			]
+		},
+		"all_obj_swamp_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:swamp_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:swamp_spawns"
+			]
+		},
+		"all_obj_windswept_hills_enderman": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "endermanoverhaul:windswept_hills_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 3000,
+			"biomes": [
+				"#endermanoverhaul:windswept_hills_spawns"
+			]
+		},
+		"all_obj_sherds": {
+			"type": "item_tag",
+			"rarity": "EPIC",
+			"content": "minecraft:decorated_pot_sherds",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000
+		},
+		"all_objs_wool": {
+			"type": "item_tag",
+			"rarity": "COMMON",
+			"content": "minecraft:wool",
+			"amount": {
+				"min": 16,
+				"max": 32
+			},
+			"unitWorth": 63
 		}
-
 	}
-
-
 }

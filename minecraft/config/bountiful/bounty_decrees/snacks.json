@@ -1,0 +1,12 @@
+{
+	"name": "Snacks",
+	"objectives": [
+		"snacks_obj"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canWanderBuy": false,
+	"canReveal": false,
+	"canSpawn": false
+}

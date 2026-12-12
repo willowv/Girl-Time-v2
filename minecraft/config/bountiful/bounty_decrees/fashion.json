@@ -1,0 +1,11 @@
+{
+	"name": "Fashion",
+	"objectives": [
+		"fashion_objs"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canWanderBuy": false,
+	"canSpawn": false
+}

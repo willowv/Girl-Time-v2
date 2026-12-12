@@ -1,11 +1,12 @@
 {
-    "name": "Portal Exploration",
+	"name": "Portal Exploration",
 	"objectives": [
-		"_nether_diving_objs",
-		"_all_objs"
+		"_nether_diving_objs"
 	],
 	"rewards": [
-		"potion_rews",
 		"_all_rews"
-	]
+	],
+	"canWanderBuy": false,
+	"canSpawn": false,
+	"canReveal": false
 }

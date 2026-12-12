@@ -1,0 +1,11 @@
+{
+	"name": "Swamp Exploration",
+	"objectives": [
+		"swamp_obj"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canWanderBuy": false,
+	"canSpawn": false
+}

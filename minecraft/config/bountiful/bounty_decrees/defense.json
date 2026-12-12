@@ -1,0 +1,11 @@
+{
+	"name": "Defense",
+	"objectives": [
+		"_all_objs"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canWanderBuy": false,
+	"canReveal": false
+}

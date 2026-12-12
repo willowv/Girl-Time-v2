@@ -1,0 +1,105 @@
+{
+	"weightMult": 10,
+	"content": {
+		"farmer_obj_melon": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "minecraft:melon",
+			"amount": {
+				"min": 8,
+				"max": 32
+			},
+			"unitWorth": 271
+		},
+		"farmer_obj_pumpkin": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "minecraft:pumpkin",
+			"amount": {
+				"min": 8,
+				"max": 32
+			},
+			"unitWorth": 193
+		},
+		"farmer_obj_wheat_bundle": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "minecraft:hay_block",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 522
+		},
+		"farmer_obj_beetroot_bundle": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:beetroot_crate",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 675
+		},
+		"farmer_obj_carrot_bundle": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:carrot_crate",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 477
+		},
+		"farmer_obj_potato_bundle": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:potato_crate",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 405
+		},
+		"farmer_obj_rice_bundle": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:rice_bag",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 531
+		},
+		"farmer_obj_tomato_bundle": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:tomato_crate",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 396
+		},
+		"farmer_obj_onion_bundle": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:onion_crate",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 396
+		},
+		"farmer_obj_cabbage_bundle": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:cabbage_crate",
+			"amount": {
+				"min": 7,
+				"max": 16
+			},
+			"unitWorth": 639
+		}
+	}
+}

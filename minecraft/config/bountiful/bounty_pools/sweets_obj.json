@@ -1,0 +1,95 @@
+{
+	"weightMult": 9,
+	"content": {
+		"sweets_obj_pies": {
+			"type": "item",
+			"rarity": "LEGENDARY",
+			"content": "#farmersdelight:pies",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 5000
+		},
+		"sweets_obj_pancake": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "supplementaries:pancake",
+			"amount": {
+				"min": 3,
+				"max": 3
+			},
+			"unitWorth": 1000
+		},
+		"sweets_obj_cookies": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "#c:foods/cookie",
+			"amount": {
+				"min": 6,
+				"max": 24
+			},
+			"unitWorth": 200
+		},
+		"sweets_obj_pie_slices": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "#c:foods/pie",
+			"amount": {
+				"min": 2,
+				"max": 4
+			},
+			"unitWorth": 1250
+		},
+		"sweets_obj_cake": {
+			"type": "item",
+			"rarity": "LEGENDARY",
+			"content": "minecraft:cake",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 8750
+		},
+		"sweets_obj_cocoa": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:hot_cocoa",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 1000
+		},
+		"sweets_obj_pop": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:melon_popsicle",
+			"amount": {
+				"min": 1,
+				"max": 2
+			},
+			"unitWorth": 1000
+		},
+		"sweets_obj_custard": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "farmersdelight:glow_berry_custard",
+			"amount": {
+				"min": 1,
+				"max": 4
+			},
+			"unitWorth": 3000
+		},
+		"sweets_obj_cake_slices": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "farmersdelight:cake_slice",
+			"amount": {
+				"min": 3,
+				"max": 6
+			},
+			"unitWorth": 1250
+		}
+	}
+}

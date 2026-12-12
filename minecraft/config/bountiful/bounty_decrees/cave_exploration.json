@@ -1,0 +1,11 @@
+{
+	"name": "Cave Exploration",
+	"objectives": [
+		"cave_obj"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canSpawn": false,
+	"canWanderBuy": false
+}

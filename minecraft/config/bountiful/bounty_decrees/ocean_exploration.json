@@ -1,0 +1,11 @@
+{
+	"name": "Ocean Exploration",
+	"objectives": [
+		"ocean_obj"
+	],
+	"rewards": [
+		"_all_rews"
+	],
+	"canSpawn": false,
+	"canWanderBuy": false
+}

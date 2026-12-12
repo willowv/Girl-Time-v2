@@ -1,106 +1,135 @@
 {
-    "content": {
-        "_nether_diving_obj_nether_wart": {
-            "type": "item",
-            "rarity": "COMMON",
-            "content": "minecraft:nether_wart",
-            "amount": {
-                "min": 1,
-                "max": 64
-            },
-            "unitWorth": 56
-        },
-
-        "_nether_diving_obj_magma_cream": {
-            "type": "item",
-            "rarity": "UNCOMMON",
-            "content": "minecraft:nether_wart",
-            "amount": {
-                "min": 1,
-                "max": 32
-            },
-            "unitWorth": 62
-        },
-
-        "_nether_diving_obj_ender_pearl": {
-            "type": "item",
-            "rarity": "UNCOMMON",
-            "content": "minecraft:nether_wart",
-            "amount": {
-                "min": 1,
-                "max": 16
-            },
-            "unitWorth": 1353
-        },
-
-        "_nether_diving_obj_nether_quartz": {
-            "type": "item",
-            "rarity": "COMMON",
-            "content": "minecraft:nether_wart",
-            "amount": {
-                "min": 1,
-                "max": 64
-            },
-            "unitWorth": 338
-        },
-
-        "_nether_diving_obj_blaze_rods": {
-            "type": "item",
-            "rarity": "RARE",
-            "content": "minecraft:blaze_rod",
-            "amount": {
-                "min": 1,
-                "max": 8
-            },
-            "unitWorth": 776
-        },
-
-        "_nether_diving_obj_wither_skeleton": {
-            "type": "entity",
+	"weightMult": 13,
+	"content": {
+		"_nether_diving_obj_magma_cream": {
+			"type": "item",
+			"rarity": "COMMON",
+			"content": "minecraft:magma_cream",
+			"amount": {
+				"min": 32,
+				"max": 64
+			},
+			"unitWorth": 100
+		},
+		"_nether_diving_obj_wither_skeleton": {
+			"type": "entity",
 			"rarity": "RARE",
-			"timeMult": 3.0,
 			"content": "minecraft:wither_skeleton",
 			"amount": {
 				"min": 1,
-				"max": 8
+				"max": 4
 			},
 			"unitWorth": 3000
-        },
-
-        "_nether_diving_obj_enderman": {
-            "type": "entity",
-            "rarity": "UNCOMMON",
-			"timeMult": 3.0,
-            "content": "minecraft:enderman",
-            "amount": {
-                "min": 1,
-                "max": 8
-            },
-            "unitWorth": 2000
-        },
-
-        "_nether_diving_obj_blaze": {
-            "type": "entity",
-            "rarity": "RARE",
-			"timeMult": 3.0,
-            "content": "minecraft:blaze",
-            "amount": {
-                "min": 1,
-                "max": 8
-            },
-            "unitWorth": 2000
-        },
-
-        "_nether_diving_obj_hoglin": {
-            "type": "entity",
-            "rarity": "COMMON",
-			"timeMult": 3.0,
-            "content": "minecraft:hoglin",
-            "amount": {
-                "min": 1,
-                "max": 8
-            },
-            "unitWorth": 2000
-        }
-    }
+		},
+		"_nether_diving_obj_blaze": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "minecraft:blaze",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 2000
+		},
+		"_nether_diving_obj_hoglin": {
+			"type": "entity",
+			"rarity": "COMMON",
+			"content": "minecraft:hoglin",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 2000
+		},
+		"nether_diving_objs_cfenderman": {
+			"type": "entity",
+			"rarity": "EPIC",
+			"content": "endermanoverhaul:crimson_forest_enderman",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 5000
+		},
+		"nether_diving_objs_nwenderman": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "endermanoverhaul:nether_wastes_enderman_spawn_egg",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 5000
+		},
+		"nether_diving_objs_ssenderman": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "endermanoverhaul:soulsand_valley_enderman_spawn_egg",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 5000
+		},
+		"nether_diving_objs_wfenderman": {
+			"type": "item",
+			"rarity": "EPIC",
+			"content": "endermanoverhaul:warped_forest_enderman_spawn_egg",
+			"amount": {
+				"min": 1,
+				"max": 3
+			},
+			"unitWorth": 5000
+		},
+		"nether_diving_objs_ghast": {
+			"type": "entity",
+			"rarity": "EPIC",
+			"content": "minecraft:ghast",
+			"amount": {
+				"min": 1,
+				"max": 1
+			},
+			"unitWorth": 8000
+		},
+		"nether_diving_objs_piglin_brute": {
+			"type": "entity",
+			"rarity": "UNCOMMON",
+			"content": "minecraft:piglin_brute",
+			"amount": {
+				"min": 2,
+				"max": 4
+			},
+			"unitWorth": 2250
+		},
+		"nether_diving_objs_nether_salad": {
+			"type": "item",
+			"rarity": "UNCOMMON",
+			"content": "farmersdelight:nether_salad",
+			"amount": {
+				"min": 2,
+				"max": 4
+			},
+			"unitWorth": 1000
+		},
+		"nether_diving_objs_rose_quartz": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "biomesoplenty:rose_quartz_block",
+			"amount": {
+				"min": 16,
+				"max": 32
+			},
+			"unitWorth": 100
+		},
+		"nether_diving_objs_quartz": {
+			"type": "item",
+			"rarity": "RARE",
+			"content": "minecraft:quartz_block",
+			"amount": {
+				"min": 16,
+				"max": 32
+			},
+			"unitWorth": 100
+		}
+	}
 }
