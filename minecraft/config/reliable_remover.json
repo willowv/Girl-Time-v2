@@ -23,6 +23,5 @@
   "enableJeiRemoval": false,
   "showJeiToast": true,
   "showJeiChatMessages": true,
-  "reloadAfterRemoval": false,
-  "blacklistedItems": []
+  "reloadAfterRemoval": false
 }

@@ -1,7 +1,8 @@
-filename = 'MoogsEndStructures-universal-1.21-2.1.1.jar'
-name = "MES - Moog's End Structures"
-side = 'server'
+filename = 'MoogsEndStructures-universal-1.21-2.2.1.jar'
+name = 'MoogsEndStructures'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [
     '1.21',
     '1.21.1',
@@ -19,20 +20,21 @@ x-prismlauncher-mc-versions = [
     '26.1.1',
     '26.1.2',
     '26.2',
-    '26.3'
+    '26.3',
+    '26.4'
 ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '2.1.1'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.2.1'
 
 [download]
-hash = '5732c98bf3d1e6aa3c76cf23db77301065dd96f060fb9bf85e8af00769bc6a93e213aad7ff79a3116b3cfd5015fe98437bdadf9fdc0dd829eae1759e3c1fee96'
+hash = 'a7c8f9ee1e9bd4abb6a3ac8e74b7b23b23a511b4df6e576d742ca3933f93e2ea1d802f1af71ee3a05cd4b9dbb33f54d8d7b07a005463aab0e7231643810b6ee5'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/r4PuRGfV/versions/S7bUhX4n/MoogsEndStructures-universal-1.21-2.1.1.jar'
+url = 'https://cdn.modrinth.com/data/r4PuRGfV/versions/dhC9IOqq/MoogsEndStructures-universal-1.21-2.2.1.jar'
 
 [update.modrinth]
 mod-id = 'r4PuRGfV'
-version = 'S7bUhX4n'
+version = 'dhC9IOqq'
 
 [[x-prismlauncher-dependencies]]
 addonId = '1oUDhxuy'

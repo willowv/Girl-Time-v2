@@ -1,18 +1,22 @@
-filename = 'mob-ai-tweaks-1.11.6-1.21.1.jar'
+filename = 'mob-ai-tweaks-1.11.7-1.21.1.jar'
 name = 'Mob AI Tweaks'
 side = ''
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.11.6'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.11.7'
 
 [download]
-hash = 'c78a00c92b05d2fad30f342ee76a6260fa2bb3fbbcaf4a2be614f83cba9d26f7a53473211c8b388bd4c6960aaeb0af63e2869e583678017f0681a52ae88cd019'
+hash = '6ffd8764f135b618da6d420e3b87dc27a6079d617404679f16823ab916aafc8a98d1b35065f296cbbadb4a467028718514b423b2c6a11a7be8c96c7ebb260991'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/egIM2bKK/versions/IXxyhHRL/mob-ai-tweaks-1.11.6-1.21.1.jar'
+url = 'https://cdn.modrinth.com/data/egIM2bKK/versions/cWgkAjoK/mob-ai-tweaks-1.11.7-1.21.1.jar'
 
 [update.modrinth]
 mod-id = 'egIM2bKK'
-version = 'IXxyhHRL'
+version = 'cWgkAjoK'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u58R1TMW'
+type = 'OPTIONAL'

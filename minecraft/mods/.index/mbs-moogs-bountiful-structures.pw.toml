@@ -1,7 +1,8 @@
-filename = 'MoogsBountifulStructures-1.21-1.0.10.jar'
-name = "MBS - Moog's Bountiful Structures"
-side = 'server'
+filename = 'MoogsBountifulStructures-universal-1.21-1.1.0.jar'
+name = 'MoogsBountifulStructures'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [
     '1.21',
     '1.21.1',
@@ -18,21 +19,26 @@ x-prismlauncher-mc-versions = [
     '26.1',
     '26.1.1',
     '26.1.2',
-    '26.2'
+    '26.2',
+    '26.3'
 ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.0.10'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.0'
 
 [download]
-hash = '9e94def52f6a5c943f2a55314613ee6ba65875a722b48c4753b4b012fb82628ce02faeaa7a0b9d98df5dcec02b1a46c5cd4b0f942c25313cd90f6a6ac5b68396'
+hash = '18edc5ecc9d577e24776ef8fb26d962268ca3df2dc62f8f1b77e7848cc3f6dac484867164d6666b98ee83bf299b6bbd457197a8c825d22c58fb0992f8cc8a578'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/Qnb1HbfK/versions/MlvqecgF/MoogsBountifulStructures-1.21-1.0.10.jar'
+url = 'https://cdn.modrinth.com/data/Qnb1HbfK/versions/vUTCGu1o/MoogsBountifulStructures-universal-1.21-1.1.0.jar'
 
 [update.modrinth]
 mod-id = 'Qnb1HbfK'
-version = 'MlvqecgF'
+version = 'vUTCGu1o'
 
 [[x-prismlauncher-dependencies]]
 addonId = '1oUDhxuy'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'HXF82T3G'
 type = 'REQUIRED'
