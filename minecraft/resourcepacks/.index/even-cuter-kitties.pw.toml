@@ -1,0 +1,39 @@
+filename = 'Even Cuter Kitties 3.3.zip'
+name = 'Even Cuter Kitties  ♡ Cat Resource Pack'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.3'
+
+[download]
+hash = '7c6c677da2d9d01aa8dfdb941c2df33d2457e77d4387ae600fee44321413fb3b4e2766311d017d5ee06d04fca3030aaf3b749ed01581987056038f2aa6772d45'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/DPyt8eNn/versions/bTPJRlzq/Even Cuter Kitties 3.3.zip'
+
+[update.modrinth]
+mod-id = 'DPyt8eNn'
+version = 'bTPJRlzq'

@@ -1,0 +1,46 @@
+filename = '§3Fresh §bWeapons & Tools Compat.zip'
+name = 'Fresh Weapons & Tools: Compat'
+side = 'client'
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.4.1'
+
+[download]
+hash = 'a2a5f369d43db754f6f6e7150e8f46ebf09379f161dd3c21e0545a5cacffaac83a6a175b0b00b2bf868342a5b9428188c648da00ed2adc8c2d3c367593f0608f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ye0j7c3u/versions/ekrDuDcO/§3Fresh §bWeapons %26 Tools Compat.zip'
+
+[update.modrinth]
+mod-id = 'ye0j7c3u'
+version = 'ekrDuDcO'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'sNfe5Lxl'
+type = 'REQUIRED'
