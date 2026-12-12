@@ -6,7 +6,7 @@
   "generalCooldown": true,
   "speedModification": true,
   "advancedExplosions": false,
-  "lenientParry": false,
+  "lenientParry": true,
   "lenientStamina": false,
   "tooltips": true,
   "tooltipCooldown": true,
