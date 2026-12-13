@@ -54,7 +54,7 @@
     "chiseled_bookshelf": true
   },
   "enhancedcats": {
-    "cat_stats": true
+    "cat_stats": false
   },
   "jadeaddons.create": {
     "filter": true,

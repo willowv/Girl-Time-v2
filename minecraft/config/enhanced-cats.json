@@ -1,5 +1,5 @@
 {
-  "forceName": true,
+  "forceName": false,
   "enableMoodSystem": false,
   "shouldShowMood": false,
   "hurtPenalty": false,
@@ -9,7 +9,7 @@
   "huntFish": false,
   "afraidOfRain": true,
   "afraidOfStorm": true,
-  "dyeName": true,
+  "dyeName": false,
   "purrEffect": true,
   "fatnessSys": false,
   "fatnessEffect": false,
