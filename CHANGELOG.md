@@ -6,7 +6,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [2.0.1] - 2026-12-13
+
+### Added
+- Blank decrees can now sometimes appear as bounty rewards
+
+### Fixed
+- Resource pack ordering adjusted so illagers are rendered correctly
+- Removed chest loot that would generate maps to structures that are disabled in the pack (using up a lot of server resources before giving up and making an empty map)
+- Removed/bumped some villager spawn limits I put on villages to reduce the ghost town vibe
+
+### Changed
+- Bounties cycle every 2 minutes instead of every 10
+- Changed the rarities and counts for some bounty pool entries
+- Turn off the cat mood system and display less information
+  - I don't quite understand how this system works but you can occasionally end up in a negative feedback loop where the cat becomes depressed and I think that's a bummer
+  - The mod is closed-source so I can't really make a Jade add-on to give hints/guidance either; I may write my own cat AI mod at some point
+- Decreased trade prices across the board; things were a bit too steep
+
+## [2.0.0] - 2026-12-12
 Updates the modpack from Minecraft 1.20.1 to 1.21.1. Note that Minecraft does not follow semantic versioning, so these changes are in fact breaking. Existing 1.1.1 worlds will not be compatible with 2.0.0, you'll need to start a fresh instance.
+
+The notes below are partial; 2.0.0 was such a significant change that I need to go back and update this list more.
 
 ### Added
 
