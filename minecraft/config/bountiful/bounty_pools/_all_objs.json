@@ -17,8 +17,8 @@
 			"rarity": "COMMON",
 			"content": "minecraft:husk",
 			"amount": {
-				"min": 4,
-				"max": 16
+				"min": 1,
+				"max": 4
 			},
 			"unitWorth": 1000,
 			"biomes": [
@@ -43,7 +43,7 @@
 			"content": "minecraft:creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000
 		},
@@ -53,7 +53,7 @@
 			"content": "creeperoverhaul:badlands_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -66,7 +66,7 @@
 			"content": "creeperoverhaul:bamboo_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -79,7 +79,7 @@
 			"content": "creeperoverhaul:beach_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -92,7 +92,7 @@
 			"content": "creeperoverhaul:birch_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -105,7 +105,7 @@
 			"content": "creeperoverhaul:dark_oak_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -118,7 +118,7 @@
 			"content": "creeperoverhaul:desert_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -131,7 +131,7 @@
 			"content": "creeperoverhaul:hills_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -144,7 +144,7 @@
 			"content": "creeperoverhaul:jungle_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -157,7 +157,7 @@
 			"content": "creeperoverhaul:mushroom_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -170,7 +170,7 @@
 			"content": "creeperoverhaul:savannah_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -183,7 +183,7 @@
 			"content": "creeperoverhaul:snowy_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -196,7 +196,7 @@
 			"content": "creeperoverhaul:spruce_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -209,7 +209,7 @@
 			"content": "creeperoverhaul:swamp_creeper",
 			"amount": {
 				"min": 1,
-				"max": 4
+				"max": 3
 			},
 			"unitWorth": 2000,
 			"biomes": [
@@ -281,9 +281,9 @@
 			"content": "minecraft:enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000
+			"unitWorth": 5000
 		},
 		"all_obj_badlands_enderman": {
 			"type": "entity",
@@ -291,9 +291,9 @@
 			"content": "endermanoverhaul:badlands_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:badlands_spawns"
 			]
@@ -304,9 +304,9 @@
 			"content": "endermanoverhaul:dark_oak_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:dark_oak_spawns"
 			]
@@ -317,9 +317,9 @@
 			"content": "endermanoverhaul:desert_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:desert_spawns"
 			]
@@ -330,9 +330,9 @@
 			"content": "endermanoverhaul:flower_fields_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:flower_fields_spawns"
 			]
@@ -343,9 +343,9 @@
 			"content": "endermanoverhaul:ice_spikes_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:ice_spikes_spawns"
 			]
@@ -356,9 +356,9 @@
 			"content": "endermanoverhaul:mushroom_fields_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:mushroom_fields_spawns"
 			]
@@ -369,9 +369,9 @@
 			"content": "endermanoverhaul:savanna_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:savanna_spawns"
 			]
@@ -382,9 +382,9 @@
 			"content": "endermanoverhaul:snowy_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:snowy_spawns"
 			]
@@ -395,9 +395,9 @@
 			"content": "endermanoverhaul:swamp_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:swamp_spawns"
 			]
@@ -408,9 +408,9 @@
 			"content": "endermanoverhaul:windswept_hills_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
-			"unitWorth": 3000,
+			"unitWorth": 5000,
 			"biomes": [
 				"#endermanoverhaul:windswept_hills_spawns"
 			]

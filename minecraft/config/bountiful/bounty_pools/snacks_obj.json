@@ -23,7 +23,7 @@
 		},
 		"snacks_obj_cider": {
 			"type": "item",
-			"rarity": "COMMON",
+			"rarity": "UNCOMMON",
 			"content": "farmersdelight:apple_cider",
 			"amount": {
 				"min": 1,
@@ -33,7 +33,7 @@
 		},
 		"snacks_obj_tea": {
 			"type": "item",
-			"rarity": "COMMON",
+			"rarity": "UNCOMMON",
 			"content": "create:builders_tea",
 			"amount": {
 				"min": 1,
@@ -43,7 +43,7 @@
 		},
 		"snacks_obj_juice": {
 			"type": "item",
-			"rarity": "COMMON",
+			"rarity": "UNCOMMON",
 			"content": "farmersdelight:melon_juice",
 			"amount": {
 				"min": 1,

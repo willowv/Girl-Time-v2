@@ -1,6 +1,6 @@
 {
     "board": {
-        "updateFrequencySecs": 600,
+        "updateFrequencySecs": 120,
         "villageGenFrequency": 0,
         "canBreak": false
     },
@@ -12,7 +12,7 @@
         "reverseMatchingAlgorithm": true,
         "initialCountPreference": {
             "min": 1,
-            "max": 1
+            "max": 2
         },
         "fillerCountPreference": {
             "min": 1,
