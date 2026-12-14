@@ -1,0 +1,16 @@
+{
+    "id": "minecraft:bell",
+    "type": "minecraft:crafting_shaped",
+    "pattern": ["PIP",
+                " G ",
+                "G G"],
+    "key": {
+        "P": {"tag": "quark:posts"},
+        "I": {"item": "minecraft:iron_ingot" },
+        "G": {"item": "minecraft:gold_ingot" }
+    },
+    "result": {
+        "count": 1,
+        "id": "minecraft:bell"
+    }
+}

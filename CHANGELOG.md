@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- There is now a recipe for bells, so that you can give the girls a place to hang out if they don't have one
+
+### Fixed
+- Removed duplicate tooltips on Farmer's Delight food effects
+
+### Removed
+- Unset all unintended keybinds to reduce unnecessary collisions for the key actions
+
 ## [2.0.1] - 2026-12-13
 
 ### Added
