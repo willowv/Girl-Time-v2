@@ -3,6 +3,29 @@
 
 # Ideas
 
+## Uncategorized
+- inventory delete slot
+- (lit) campfires should be meeting places
+- enchantability as an attribute - increase your enchants' chance of rolling bonus enchantments
+- have villagers sit during meeting time instead of idle
+  - tune distance so they fill the pews in the cabin church if there's a bell at the back
+- bounties: snacks should be worth more than cookies
+- ranged xp accumulating too fast
+- reduce frequency of libraray
+- make a common wool and common cookies tag for bounties
+- farmer sells calendar
+- using water to fill a cauldron should not count as using a potion for enchanting XP
+- add storage crate to carryon
+- separate out the villager jade plug-in into its own, less gendered mod for others to use
+- add a cat jade plug-in that surfaces more about cat behavior
+- add to villager plug-in: bell displays names of the villagers who hang out there
+- add to villager plug-in: tooltip if they don't have enough food nutrition in their inventory for breeding
+- make cats, dogs, and villagers not sink in powder snow (it's a bummer!!)
+- add some random little villager shops around the world, perhaps instead of the villager buildings that they immediately flee lol
+- rope conversion recipes and tooltips about their different behaviors
+- update power and arrow velocity tooltips to be more specific about the effect on range and damage
+- look into an arrow deflection attribute, so carried cover can do that instead of damage reduction
+
 ## More tooltips / loading screen tips
 - Goat horn draws aggro from all nearby hostiles
 - wraith soul bead leads you to the nearest nether fortress
