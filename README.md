@@ -25,6 +25,9 @@
 - rope conversion recipes and tooltips about their different behaviors
 - update power and arrow velocity tooltips to be more specific about the effect on range and damage
 - look into an arrow deflection attribute, so carried cover can do that instead of damage reduction
+- reduce frequency of idas:abandoned_vineyard
+- increase integrated villages spacing
+- move cave spiders over to cave exploration
 
 ## More tooltips / loading screen tips
 - Goat horn draws aggro from all nearby hostiles
