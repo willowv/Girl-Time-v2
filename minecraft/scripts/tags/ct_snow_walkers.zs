@@ -1,0 +1,10 @@
+<tag:entity_type:minecraft:powder_snow_walkable_mobs>.add([
+    <entitytype:minecraft:villager>,
+    <entitytype:minecraft:wandering_trader>,
+    <entitytype:minecraft:witch>,
+    <entitytype:minecraft:cat>,
+    <entitytype:minecraft:zombie_villager>,
+    <entitytype:minecraft:wolf>
+]);
+<tag:entity_type:minecraft:powder_snow_walkable_mobs>.add(
+    <tag:entity_type:minecraft:illager>);

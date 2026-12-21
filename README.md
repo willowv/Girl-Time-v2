@@ -10,10 +10,6 @@
 - have villagers sit during meeting time instead of idle
   - tune distance so they fill the pews in the cabin church if there's a bell at the back
 - bounties: snacks should be worth more than cookies
-- ranged xp accumulating too fast
-- reduce frequency of libraray
-- make a common wool and common cookies tag for bounties
-- farmer sells calendar
 - using water to fill a cauldron should not count as using a potion for enchanting XP
 - add storage crate to carryon
 - separate out the villager jade plug-in into its own, less gendered mod for others to use
@@ -23,11 +19,34 @@
 - make cats, dogs, and villagers not sink in powder snow (it's a bummer!!)
 - add some random little villager shops around the world, perhaps instead of the villager buildings that they immediately flee lol
 - rope conversion recipes and tooltips about their different behaviors
-- update power and arrow velocity tooltips to be more specific about the effect on range and damage
 - look into an arrow deflection attribute, so carried cover can do that instead of damage reduction
-- reduce frequency of idas:abandoned_vineyard
-- increase integrated villages spacing
-- move cave spiders over to cave exploration
+- leather bounty?
+- replace uncraftable potion loot
+- oasis market stalls (probably market stalls in general) need bearding
+- hat stand rendering error?
+- lunchbox tooltips on how to use it
+- make the quiver not on left shift
+- let villagers open gates if they're trapped?
+- moss carpet trapping villagers?
+- Finer control over what sorts of blocks villager will walk on
+- allays can get stuck in create seats; also they should teleport with you
+- decorative; villagers don't want to use this
+- help wanted mod - set priority for job selection on a given poi block
+- show me where mod - if a villager is missing something (bed, job, hangout), you can tell them to follow you. if you lead them to one, they'll tip you with experience and an emerald / nuggets
+- skill where mining ore gives you a bit of health back
+- are the cabin's scaffolding windows why my cabin villagers are dead?
+- combining redstone and lapis for purple dye? (for emergency cave escape?)
+- villager mod that makes them invincible?
+- allow aqua afinity enchant on tools?
+- armor piercing enchant for two-handed weapons
+- beast mastery xp from killing while riding a horse?
+- fix double music - bg music will play over jukebox music
+- get a bounty complete sound??? - this may be due to an NPE in bountiful
+- food history lost on death - is this only if you die in the nether?
+- biomes o plenty redhead song unlocalized
+- hunting skill level 1 is actually more where I want level 5 to be (maybe, looting 3 is skewing this)
+- make mining xp depend on hardness of the block?
+- I'd like it if every spawner spawned at least one monster to deal with
 
 ## More tooltips / loading screen tips
 - Goat horn draws aggro from all nearby hostiles
@@ -49,3 +68,4 @@
 - Make a simple demo world/map to walk people through the various features
 - a singleplayer version, a client-only version, and a server-only version
   - maybe performance options as well
+- Use localized strings instead of plain text for my bounties, lore tags, etc.

@@ -41,7 +41,7 @@
 	},
 	"arrow_speed": {
 		"title": "Archery",
-		"description": "Fire arrows with 5% more base velocity, increasing damage and range.",
+		"description": "Fire arrows with 5% more base velocity and damage.",
 		"icon": {
 			"type": "item",
 			"data": {

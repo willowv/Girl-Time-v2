@@ -15,6 +15,7 @@ Substantial changes but nothing that would break an existing world or make it un
 - Now uses the Default Options mod instead of overriding players' options.txt as part of the modpack
 - Search for keybinds by name in the controls menu
 - Ixeris for better client performance via threaded event polling separate from the render thread
+- Wandering Trader sells villager eggs
 
 ### Fixed
 - Removed duplicate tooltips on Farmer's Delight food effects
@@ -38,6 +39,17 @@ Substantial changes but nothing that would break an existing world or make it un
 - Made water a bit murkier
 - Less intrusive first person burning animation
 - Wheat dough now uses flour and egg; I wanted to modify the wheat/water recipe instead but it's a hard-coded feature of Farmer's Delight
+- Cats, wolves, villagers, illagers, and zombie villagers no longer sink in powder snow
+  - Villagers are rabbits, illagers are foxes, and cats and wolves should never die for stupid reasons~
+- Changed levitation splash potion from cleric to a non-splash potion, for ascending to airships
+- Cartographer sells a spyglass, and map prices reduced
+- Farmer sells a calendar
+- Farmer, Butcher, and Fisherman have more trade diversity but fewer picks per level
+- Reduced prices on cassettes
+- Moved target dummy sale from Master Shepherd to level 1 weaponsmith and level 1 fletcher
+- Cleric sells fire resistance potions
+- Made snack bounties worth more
+- Tweaked some language
 
 ### Removed
 - Unset all unintended keybinds to reduce unnecessary collisions for the key actions

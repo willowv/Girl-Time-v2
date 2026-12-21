@@ -9,7 +9,7 @@
 				"min": 2,
 				"max": 4
 			},
-			"unitWorth": 1000
+			"unitWorth": 1500
 		},
 		"snacks_obj_snacks_bulk": {
 			"type": "item",
@@ -19,7 +19,7 @@
 				"min": 4,
 				"max": 16
 			},
-			"unitWorth": 1000
+			"unitWorth": 1500
 		},
 		"snacks_obj_cider": {
 			"type": "item",
@@ -33,7 +33,7 @@
 		},
 		"snacks_obj_tea": {
 			"type": "item",
-			"rarity": "UNCOMMON",
+			"rarity": "EPIC",
 			"content": "create:builders_tea",
 			"amount": {
 				"min": 1,
