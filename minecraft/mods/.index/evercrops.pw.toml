@@ -1,0 +1,19 @@
+filename = 'evercrops-neoforge-1.21.1-4.4.1.jar'
+name = 'EverCrops'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '4.4.1'
+
+[download]
+hash = '9c9deadda82f6d82f0bca407890e7d15a1bd7facc6b325192ef9bae413ea012b33b8923fceb22da628b92cd01cc290d945c722440e1b9be6f7103b84a14100f5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QO3WkxmI/versions/ZaQZLPaG/evercrops-neoforge-1.21.1-4.4.1.jar'
+
+[update.modrinth]
+mod-id = 'QO3WkxmI'
+version = 'ZaQZLPaG'

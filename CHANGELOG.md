@@ -5,16 +5,40 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.1.0] - 2026-12-20
 
 ### Added
 - There is now a recipe for bells, so that you can give the girls a place to hang out if they don't have one
+- A skill for swimming in lava if you are so inclined (you'll still need fire resistance!)
+- Crops grow based on how much time has passed since they were last loaded, in addition to their normal growth in loaded chunks
 
 ### Fixed
 - Removed duplicate tooltips on Farmer's Delight food effects
+- Fixed a bug where Voracious Appetite skill was reducing consumption time by 71% instead of 33%
+- Actually turn off the cat mood system; the config values seem to be labeled the opposite of what they actually do T_T
+- Fixed a couple of the Portal Exploration bounties being for spawn eggs instead of entity kills
+
+### Changed
+- Reduced backpack inventory slots and increased upgrades for the different tiers
+- Zoom out further on the Antique Atlas
+- Tweaked Portal Exploration objectives
+- Increased the spacing of villages and airship fleets
+- Reduced the frequency of some common structures that were spawning multiple times near each other in the same biome
+- Moved Cave Spider from Defense bounties to Cave Exploration bounties
+- Moved the life steal skill to the metabolism skills
+- Updated skill descriptions to be more concrete about the improvements
+- Moved moth wool from the basic wool bounty to its own legendary bounty with much greater value
+- Reduced the Ancient Knowledge experience multiplier from 400% to 150% per level
+- Enchanting experience is now gained when brewing potions instead of when using them
+- Turned skill experience gain from kills down a bit
+- Made water a bit murkier
+- Less intrusive first person burning animation
+- Wheat dough now uses flour and egg; I wanted to modify the wheat/water recipe instead but it's a hard-coded feature of Farmer's Delight
 
 ### Removed
 - Unset all unintended keybinds to reduce unnecessary collisions for the key actions
+- Removed estrogen cookies from the basic cookies bounty (they're covered in the Hormone Replacement decree)
+- Removed non-cassette music discs for consistency
 
 ## [2.0.1] - 2026-12-13
 

@@ -1,0 +1,19 @@
+filename = 'Low_fire_1.21.zip'
+name = 'Low Fire TXF'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21'
+
+[download]
+hash = '40d4161056f99c60bd23a38d708cf45e7cb488e8e156d08ac0048493a8e4ed7ce67e106d2935d25e8d0593a23d5d6a087305b65004a4dc4821b5eb0e070d9dc9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wKu40yBb/versions/TCL9O0Ag/Low_fire_1.21.zip'
+
+[update.modrinth]
+mod-id = 'wKu40yBb'
+version = 'TCL9O0Ag'

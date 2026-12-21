@@ -1,5 +1,5 @@
 {
-	"weightMult": 7,
+	"weightMult": 8,
 	"content": {
 		"cave_obj_salad": {
 			"type": "item",
@@ -70,6 +70,16 @@
 				"max": 32
 			},
 			"unitWorth": 200
+		},
+		"all_obj_cave_spider": {
+			"type": "entity",
+			"rarity": "RARE",
+			"content": "minecraft:cave_spider",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 800
 		}
 	}
 }

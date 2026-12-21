@@ -1,7 +1,7 @@
 {
-	"health": {
+	"swimming": {
 		"title": "Swimming",
-		"description": "Move faster underwater and hold your breath for longer.",
+		"description": "Move and mine 2% faster underwater and hold your breath for 6 seconds longer.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -21,7 +21,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.oxygen_bonus",
-					"value": 0.2,
+					"value": 0.4,
 					"operation": "addition"
 				}
 			},
@@ -35,9 +35,37 @@
 			}
 		]
 	},
+	"lava_diver": {
+		"title": "Lava Diver",
+		"description": "You can see further and move 50% faster while submerged in lava. It still hurts really bad though.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "lava_bucket"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additionalentityattributes:player.lava_visibility",
+					"value": 6,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "additionalentityattributes:generic.lava_speed",
+					"value": 0.5,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
 	"regen": {
 		"title": "Metabolism",
-		"description": "Get more healing from food.",
+		"description": "Increase base health regeneration from food by 2%.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -57,7 +85,7 @@
 	},
 	"speed": {
 		"title": "Speed",
-		"description": "Move faster while sprinting.",
+		"description": "Increase base sprinting speed by 2%.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -77,7 +105,7 @@
 	},
 	"stamina": {
 		"title": "Stamina",
-		"description": "Get hungry slower.",
+		"description": "Increase base stamina per hunger point by 10%.",
 		"size": 1,
 		"icon": {
 			"type": "item",
@@ -91,14 +119,14 @@
 				"data": {
 					"attribute": "puffish_attributes:stamina",
 					"value": 0.1,
-					"operation": "addition"
+					"operation": "multiply_base"
 				}
 			}
 		]
 	},
 	"acrobatics": {
 		"title": "Acrobatics",
-		"description": "Jump higher and take less damage from falling.",
+		"description": "Jump ~0.2 blocks higher and take half a block less of falling damage.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -126,7 +154,7 @@
 	},
 	"mining": {
 		"title": "Mining",
-		"description": "Break blocks faster.",
+		"description": "Break blocks 2% faster.",
 		"icon": {
 			"type": "effect",
 			"data": {
@@ -152,7 +180,7 @@
 			}
 		]
 	},
-	"iron_gift": {
+	"life_steal": {
 		"title": "Earth's Embrace",
 		"description": "Gain 5% life steal on physical damage dealt.",
 		"icon": {
@@ -172,7 +200,7 @@
 			}
 		]
 	},
-	"food_gift": {
+	"voracious_appetite": {
 		"title": "Voracious Appetite",
 		"description": "Decrease the amount of time it takes to eat or drink by 33%.",
 		"icon": {
@@ -186,7 +214,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:consuming_speed",
-					"value": 1.5,
+					"value": 0.5,
 					"operation": "multiply_base"
 				}
 			}

@@ -236,16 +236,6 @@
 			},
 			"unitWorth": 1000
 		},
-		"all_obj_cave_spider": {
-			"type": "entity",
-			"rarity": "RARE",
-			"content": "minecraft:cave_spider",
-			"amount": {
-				"min": 4,
-				"max": 8
-			},
-			"unitWorth": 800
-		},
 		"all_obj_bogged": {
 			"type": "entity",
 			"rarity": "COMMON",
@@ -428,12 +418,22 @@
 		"all_objs_wool": {
 			"type": "item_tag",
 			"rarity": "COMMON",
-			"content": "minecraft:wool",
+			"content": "girltime:common_wool",
 			"amount": {
 				"min": 16,
 				"max": 32
 			},
 			"unitWorth": 63
+		},
+		"all_objs_moth_wool": {
+			"type": "item",
+			"rarity": "LEGENDARY",
+			"content": "estrogen:moth_wool",
+			"amount": {
+				"min": 4,
+				"max": 8
+			},
+			"unitWorth": 2000
 		}
 	}
 }

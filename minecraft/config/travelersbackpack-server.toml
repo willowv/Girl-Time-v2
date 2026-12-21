@@ -47,7 +47,7 @@
 			#Number of inventory slots for the tier
 			# Default: 27
 			# Range: 1 ~ 154
-			inventorySlotCount = 27
+			inventorySlotCount = 18
 			#Number of upgrade slots for the tier
 			# Default: 2
 			# Range: 0 ~ 10
@@ -66,7 +66,7 @@
 			#Number of inventory slots for the tier
 			# Default: 45
 			# Range: 1 ~ 154
-			inventorySlotCount = 36
+			inventorySlotCount = 27
 			#Number of upgrade slots for the tier
 			# Default: 3
 			# Range: 0 ~ 10
@@ -85,7 +85,7 @@
 			#Number of inventory slots for the tier
 			# Default: 63
 			# Range: 1 ~ 154
-			inventorySlotCount = 45
+			inventorySlotCount = 36
 			#Number of upgrade slots for the tier
 			# Default: 4
 			# Range: 0 ~ 10
@@ -104,15 +104,15 @@
 			#Number of inventory slots for the tier
 			# Default: 81
 			# Range: 1 ~ 154
-			inventorySlotCount = 54
+			inventorySlotCount = 45
 			#Number of upgrade slots for the tier
 			# Default: 5
 			# Range: 0 ~ 10
-			upgradeSlotCount = 4
+			upgradeSlotCount = 5
 			#Number of tool slots for the tier
 			# Default: 5
 			# Range: 0 ~ 8
-			toolSlotCount = 6
+			toolSlotCount = 5
 			#Tank capacity per row of backpack storage, 1000 equals 1 Bucket (Leather backpack 3 rows of 9 slots = 3 * 1000
 			# Default: 1000
 			# Range: 1 ~ 100000
@@ -123,15 +123,15 @@
 			#Number of inventory slots for the tier
 			# Default: 99
 			# Range: 1 ~ 154
-			inventorySlotCount = 63
+			inventorySlotCount = 54
 			#Number of upgrade slots for the tier
 			# Default: 6
 			# Range: 0 ~ 10
-			upgradeSlotCount = 4
+			upgradeSlotCount = 6
 			#Number of tool slots for the tier
 			# Default: 6
 			# Range: 0 ~ 8
-			toolSlotCount = 8
+			toolSlotCount = 6
 			#Tank capacity per row of backpack storage, 1000 equals 1 Bucket (Leather backpack 3 rows of 9 slots = 3 * 1000
 			# Default: 1000
 			# Range: 1 ~ 100000

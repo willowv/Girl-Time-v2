@@ -20,7 +20,7 @@ graveStyle = "CAUSE"
 # 0: 1x1 chunk = 1 tile | 6: 64x64 chunks = 1 tile
 # range: 0 - 6
 # default: 5
-maxTileChunks = 4
+maxTileChunks = 6
 # The maximum size to render a tile at, as a power of 2 multiplier
 # Effectively the 'maximum zoom'
 # 0: 1 tile = 16x16 | 3: 1 tile = 128x128

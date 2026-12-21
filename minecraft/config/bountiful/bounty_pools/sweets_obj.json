@@ -24,7 +24,7 @@
 		"sweets_obj_cookies": {
 			"type": "item",
 			"rarity": "UNCOMMON",
-			"content": "#c:foods/cookie",
+			"content": "#girltime:common_cookies",
 			"amount": {
 				"min": 6,
 				"max": 24

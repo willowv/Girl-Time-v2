@@ -49,7 +49,15 @@
             "travelersbackpack:villager",
             "travelersbackpack:iron_golem",
             "reliable_requiem:crystal_shard",
-            "reliable_requiem:crystal_heart"
+            "reliable_requiem:crystal_heart",
+            "biomesoplenty:music_disc_wanderer",
+            "supplementaries:music_disc_heave_ho",
+            "idas:disc_fragment_slither",
+            "idas:music_disc_slither",
+            "idas:music_disc_calidum",
+            "integrated_stronghold:disc_fragment_sight",
+            "integrated_stronghold:music_disc_sight",
+            "integrated_stronghold:music_disc_forlorn"
         ]
     },
     {

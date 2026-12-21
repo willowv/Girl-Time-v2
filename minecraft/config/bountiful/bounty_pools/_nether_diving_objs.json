@@ -6,20 +6,20 @@
 			"rarity": "COMMON",
 			"content": "minecraft:magma_cream",
 			"amount": {
-				"min": 32,
-				"max": 64
+				"min": 8,
+				"max": 16
 			},
-			"unitWorth": 100
+			"unitWorth": 400
 		},
 		"_nether_diving_obj_wither_skeleton": {
 			"type": "entity",
 			"rarity": "RARE",
 			"content": "minecraft:wither_skeleton",
 			"amount": {
-				"min": 1,
-				"max": 4
+				"min": 4,
+				"max": 8
 			},
-			"unitWorth": 3000
+			"unitWorth": 2000
 		},
 		"_nether_diving_obj_blaze": {
 			"type": "entity",
@@ -36,10 +36,10 @@
 			"rarity": "COMMON",
 			"content": "minecraft:hoglin",
 			"amount": {
-				"min": 4,
-				"max": 8
+				"min": 2,
+				"max": 4
 			},
-			"unitWorth": 2000
+			"unitWorth": 4000
 		},
 		"nether_diving_objs_cfenderman": {
 			"type": "entity",
@@ -47,37 +47,37 @@
 			"content": "endermanoverhaul:crimson_forest_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
 			"unitWorth": 5000
 		},
 		"nether_diving_objs_nwenderman": {
-			"type": "item",
+			"type": "entity",
 			"rarity": "EPIC",
-			"content": "endermanoverhaul:nether_wastes_enderman_spawn_egg",
+			"content": "endermanoverhaul:nether_wastes_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
 			"unitWorth": 5000
 		},
 		"nether_diving_objs_ssenderman": {
-			"type": "item",
+			"type": "entity",
 			"rarity": "EPIC",
-			"content": "endermanoverhaul:soulsand_valley_enderman_spawn_egg",
+			"content": "endermanoverhaul:soulsand_valley_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
 			"unitWorth": 5000
 		},
 		"nether_diving_objs_wfenderman": {
-			"type": "item",
+			"type": "entity",
 			"rarity": "EPIC",
-			"content": "endermanoverhaul:warped_forest_enderman_spawn_egg",
+			"content": "endermanoverhaul:warped_forest_enderman",
 			"amount": {
 				"min": 1,
-				"max": 3
+				"max": 1
 			},
 			"unitWorth": 5000
 		},
@@ -87,9 +87,9 @@
 			"content": "minecraft:ghast",
 			"amount": {
 				"min": 1,
-				"max": 1
+				"max": 4
 			},
-			"unitWorth": 8000
+			"unitWorth": 5000
 		},
 		"nether_diving_objs_piglin_brute": {
 			"type": "entity",

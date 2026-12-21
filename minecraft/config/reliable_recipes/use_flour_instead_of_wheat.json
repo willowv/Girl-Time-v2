@@ -1,7 +1,7 @@
 [
   {
     "action": "replace_input",
-    "output": ["farmersdelight:pie_crust", "farmersdelight:apple_pie", "farmersdelight:wheat_dough", "#c:foods/cookie", "minecraft:cake"],
+    "output": ["farmersdelight:pie_crust", "farmersdelight:apple_pie", "farmersdelight:wheat_dough", "minecraft:cake"],
     "target": ["minecraft:wheat", "#c:crops/wheat"],
     "replacement": "#c:flours"
   },
