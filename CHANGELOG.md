@@ -12,12 +12,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - A skill for swimming in lava if you are so inclined (you'll still need fire resistance!)
 - Crops grow based on how much time has passed since they were last loaded, in addition to their normal growth in loaded chunks
 - Use the Default Options mod instead of overriding players' options.txt as part of the modpack
+- Search for keybinds by name in the controls menu
+- Ixeris for better client performance via threaded event polling separate from the render thread
 
 ### Fixed
 - Removed duplicate tooltips on Farmer's Delight food effects
 - Fixed a bug where Voracious Appetite skill was reducing consumption time by 71% instead of 33%
 - Actually turn off the cat mood system; the config values seem to be labeled the opposite of what they actually do T_T
 - Fixed a couple of the Portal Exploration bounties being for spawn eggs instead of entity kills
+- Allow mobs with equipped items to despawn naturally and drop player items when despawning
 
 ### Changed
 - Reduced backpack inventory slots and increased upgrades for the different tiers
