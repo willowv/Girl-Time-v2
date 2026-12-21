@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - There is now a recipe for bells, so that you can give the girls a place to hang out if they don't have one
 - A skill for swimming in lava if you are so inclined (you'll still need fire resistance!)
 - Crops grow based on how much time has passed since they were last loaded, in addition to their normal growth in loaded chunks
+- Use the Default Options mod instead of overriding players' options.txt as part of the modpack
 
 ### Fixed
 - Removed duplicate tooltips on Farmer's Delight food effects
