@@ -6,19 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [2.1.0] - 2026-12-20
+Substantial changes but nothing that would break an existing world or make it unplayable.
 
 ### Added
 - There is now a recipe for bells, so that you can give the girls a place to hang out if they don't have one
 - A skill for swimming in lava if you are so inclined (you'll still need fire resistance!)
 - Crops grow based on how much time has passed since they were last loaded, in addition to their normal growth in loaded chunks
-- Use the Default Options mod instead of overriding players' options.txt as part of the modpack
+- Now uses the Default Options mod instead of overriding players' options.txt as part of the modpack
 - Search for keybinds by name in the controls menu
 - Ixeris for better client performance via threaded event polling separate from the render thread
 
 ### Fixed
 - Removed duplicate tooltips on Farmer's Delight food effects
 - Fixed a bug where Voracious Appetite skill was reducing consumption time by 71% instead of 33%
-- Actually turn off the cat mood system; the config values seem to be labeled the opposite of what they actually do T_T
 - Fixed a couple of the Portal Exploration bounties being for spawn eggs instead of entity kills
 - Allow mobs with equipped items to despawn naturally and drop player items when despawning
 
@@ -43,6 +43,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Unset all unintended keybinds to reduce unnecessary collisions for the key actions
 - Removed estrogen cookies from the basic cookies bounty (they're covered in the Hormone Replacement decree)
 - Removed non-cassette music discs for consistency
+- Actually turn off the cat mood system; the config values seem to be labeled the opposite of what they actually do T_T
 
 ## [2.0.1] - 2026-12-13
 
