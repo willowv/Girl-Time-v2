@@ -1,21 +1,21 @@
-filename = 'entity_model_features-3.3.16-1.21-neoforge.jar'
+filename = 'entity_model_features-3.3.17-1.21-neoforge.jar'
 name = 'Entity Model Features'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '3.3.16-neoforge-1.21'
+x-prismlauncher-version-number = '3.3.17-neoforge-1.21'
 
 [download]
-hash = '5754078134f4dbcb3cc3eefaca206b43a7ebb0bd615c8cf9f40614354cca2151bdcb7a51431bf4017d3640d964b132ccc5e2a19c5260f49d75d27cd2af6d24a8'
+hash = 'e6a368ef15e409980f8636505908d9c86f80bb0ebc851a1e1e3c7d3cbd8cce966aa03e1dc13881074a8c6ce89c1d33a68ee3192f61212a39e42642779de5e611'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar'
+url = 'https://cdn.modrinth.com/data/4I1XuqiY/versions/u8G9bycc/entity_model_features-3.3.17-1.21-neoforge.jar'
 
 [update.modrinth]
 mod-id = '4I1XuqiY'
-version = 'aGnXZLgh'
+version = 'u8G9bycc'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'BVzZfTc1'

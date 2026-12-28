@@ -1,4 +1,4 @@
-filename = 'collective-1.21.1-8.91.jar'
+filename = 'collective-1.21.1-9.8.jar'
 name = 'Collective'
 side = ''
 x-prismlauncher-dependencies = []
@@ -6,14 +6,14 @@ x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '1.21.1-8.91-fabric+forge+neo'
+x-prismlauncher-version-number = '1.21.1-9.8-fabric+forge+neo'
 
 [download]
-hash = 'fc328f256f1f4331e4d6c4cde0db3a3b35b3b7f2d6def5129fe735bbcf2dd2f4f98fa90f9f0ced0b0c049aa8113c7e887eedccb354b9d0c201c2f7721027c6ee'
+hash = 'c4077f882c44e1706db0cfa886845cf31b2ba80f8dc4b02a65daab0e43363d73bd3788b678827b0aa6ad65ecda528514d21d950db630d877912ced3c55233799'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/e0M1UDsY/versions/smQkMl5j/collective-1.21.1-8.91.jar'
+url = 'https://cdn.modrinth.com/data/e0M1UDsY/versions/KbNtpjar/collective-1.21.1-9.8.jar'
 
 [update.modrinth]
 mod-id = 'e0M1UDsY'
-version = 'smQkMl5j'
+version = 'KbNtpjar'
