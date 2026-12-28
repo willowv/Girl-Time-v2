@@ -514,7 +514,7 @@
 	Emotes = true
 	"Enhanced Ladders" = true
 	"Glass Shard" = true
-	"Gold Tools Have Fortune" = true
+	"Gold Tools Have Fortune" = false
 	"Grab Chickens" = false
 	"Hoe Harvesting" = true
 	"Horses Swim" = false
