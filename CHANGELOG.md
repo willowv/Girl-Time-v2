@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 ### Fixed
+- Pulled in Spice of Life update which fixes health bonus getting desynced on death
 
 ### Changed
 - Toolsmith, Armorer, and Weaponsmith now have specific enchantments for their Stone/Wood/Gold tier items which make them more reliably worthwhile as purchases
