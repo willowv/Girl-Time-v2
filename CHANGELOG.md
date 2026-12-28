@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Mod Updates
 - Pulled in Spice of Life update which fixes health bonus getting desynced on death
 - Distant Horizons Performance Improvements
+- More Moog's Nether Structures, and a new Fortress standalone mod with intact, damaged, and ruined variants of the Nether Fortress.
 
 ### Changed
 - Toolsmith, Armorer, and Weaponsmith now have specific enchantments for their Stone/Wood/Gold tier items which make them more reliably worthwhile as purchases
