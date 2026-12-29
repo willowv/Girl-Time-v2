@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ### Added
+- The Starter Book text is now localizable (though not yet localized for anything besides en_us)
+- Custom tooltips for some items
 
 ### Mod Updates
 - Pulled in Spice of Life update which fixes health bonus getting desynced on death
